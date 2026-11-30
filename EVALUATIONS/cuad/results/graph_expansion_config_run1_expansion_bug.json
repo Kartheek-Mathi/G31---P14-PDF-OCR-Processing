@@ -1,0 +1,41 @@
+{
+  "max_hops": 1,
+  "max_added_passages": 5,
+  "seed_count": 5,
+  "graph": "llm",
+  "graph_backend": "neo4j",
+  "grid": [
+    {
+      "max_hops": 1,
+      "max_added_passages": 5,
+      "val_multi_recall@10": 0.611111111111111
+    },
+    {
+      "max_hops": 1,
+      "max_added_passages": 10,
+      "val_multi_recall@10": 0.611111111111111
+    },
+    {
+      "max_hops": 1,
+      "max_added_passages": 20,
+      "val_multi_recall@10": 0.611111111111111
+    },
+    {
+      "max_hops": 2,
+      "max_added_passages": 5,
+      "val_multi_recall@10": 0.611111111111111
+    },
+    {
+      "max_hops": 2,
+      "max_added_passages": 10,
+      "val_multi_recall@10": 0.611111111111111
+    },
+    {
+      "max_hops": 2,
+      "max_added_passages": 20,
+      "val_multi_recall@10": 0.611111111111111
+    }
+  ],
+  "rule": "max validation multi-clause Recall@10; ties -> smaller values",
+  "frozen_utc": "2026-11-29T11:04:05Z"
+}

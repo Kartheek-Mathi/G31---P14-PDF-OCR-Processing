@@ -1,4 +1,3 @@
-"""Build plots from saved metrics and crop genuine app screenshots for the paper."""
 from pathlib import Path
 import json
 import numpy as np
@@ -44,7 +43,6 @@ def main():
     for i,(v,w) in enumerate(zip(a,b)):
         ax.text(i-width/2,v+.02,f"{v:.3f}",ha="center",fontsize=9);ax.text(i+width/2,w+.02,f"{w:.3f}",ha="center",fontsize=9)
     ax.spines[['top','right']].set_visible(False);save(fig,"retrieval-by-type")
-    # Vector architecture drawing (not a data chart).
     path=FIG/"architecture.pdf";c=canvas.Canvas(str(path),pagesize=(800,265))
     ink=HexColor("#173247");fill=HexColor("#eef4f5");accent=HexColor("#087f8c")
     boxes=[(12,"PDF / SCAN",["Validate size and pages","Native text; OCR if empty"]),
@@ -58,12 +56,11 @@ def main():
         for j,line in enumerate(lines):c.drawString(x+13,157-j*16,line)
         if x<600:
             c.setStrokeColor(ink);c.line(x+184,157,x+195,157);c.line(x+195,157,x+191,160);c.line(x+195,157,x+191,154)
-    c.setFillColor(ink);c.setFont("Helvetica-Bold",12);c.drawString(12,237,"DOCWEAVE / EXECUTED CORE PIPELINE")
+    c.setFillColor(ink);c.setFont("Helvetica-Bold",12);c.drawString(12,237,"WORKFLOW_PILOT / EXECUTED CORE PIPELINE")
     c.setFont("Helvetica",10);c.drawString(12,79,"Evidence contract: original PDF hash + page + chunk ID + exact source quote on each relation")
     c.setDash(4,3);c.setStrokeColor(HexColor("#9badb4"));c.roundRect(12,14,776,41,5,stroke=1,fill=0);c.setDash()
     c.setFont("Helvetica",9);c.drawString(25,36,"Optional, not live-evaluated: Ollama LLM extraction  |  Neo4j export  |  Docling Markdown conversion")
     c.save();doc=pdfium.PdfDocument(path);page=doc[0];bitmap=page.render(scale=3);bitmap.to_pil().save(FIG/"architecture.png");bitmap.close();page.close();doc.close()
-    # Crops remove surrounding navigation, preserving actual UI content.
     for name,box in {
         "02-documents.png":(280,120,1495,1100),
         "03-graph.png":(280,220,1495,920),

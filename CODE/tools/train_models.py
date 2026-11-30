@@ -1,4 +1,3 @@
-"""Train classical and neural relation classifiers using only the train split."""
 from __future__ import annotations
 from pathlib import Path
 import sys, json, copy, time, platform, random
@@ -8,8 +7,8 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score, accuracy_score
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from docweave.schema import LABELS, masked
-from docweave.neural import RelationModel, tokens, encode
+from workflow_pilot.schema import LABELS, masked
+from workflow_pilot.neural import RelationModel, tokens, encode
 ROOT = Path(__file__).resolve().parents[2]
 
 def batch(sequences, indices):

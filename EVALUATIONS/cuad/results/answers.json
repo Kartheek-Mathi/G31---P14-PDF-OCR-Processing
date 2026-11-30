@@ -1,0 +1,84 @@
+{
+  "status": "ok",
+  "model": "qwen2.5:7b-instruct",
+  "options": {
+    "temperature": 0,
+    "seed": 573,
+    "num_ctx": 4096
+  },
+  "budget_tokens": 2000,
+  "tokenizer": "Qwen/Qwen2.5-7B-Instruct",
+  "graph": "llm",
+  "n_questions": 60,
+  "systems": {
+    "bm25": {
+      "n": 60,
+      "abstention_accuracy": 0.6166666666666667,
+      "abstention_accuracy_unanswerable": 0.9166666666666666,
+      "answered_rate_answerable": 0.5416666666666666,
+      "citation_precision_proxy_vs_gold_evidence": 0.6981132075471698,
+      "cited_claims": 53,
+      "citation_coverage": 0.8688524590163934,
+      "token_f1_short_answers": 0.6177719221197482,
+      "token_f1_n": 9,
+      "invalid_citations_dropped": 27,
+      "invalid_outputs": 0,
+      "answer_seconds": {
+        "median": 38.96,
+        "p95": 78.85
+      }
+    },
+    "dense": {
+      "n": 60,
+      "abstention_accuracy": 0.6,
+      "abstention_accuracy_unanswerable": 0.9166666666666666,
+      "answered_rate_answerable": 0.5208333333333334,
+      "citation_precision_proxy_vs_gold_evidence": 0.5079365079365079,
+      "cited_claims": 63,
+      "citation_coverage": 0.8076923076923077,
+      "token_f1_short_answers": 0.3105413105413105,
+      "token_f1_n": 9,
+      "invalid_citations_dropped": 42,
+      "invalid_outputs": 1,
+      "answer_seconds": {
+        "median": 46.04,
+        "p95": 252.2
+      }
+    },
+    "hybrid": {
+      "n": 60,
+      "abstention_accuracy": 0.6333333333333333,
+      "abstention_accuracy_unanswerable": 0.9166666666666666,
+      "answered_rate_answerable": 0.5625,
+      "citation_precision_proxy_vs_gold_evidence": 0.6666666666666666,
+      "cited_claims": 54,
+      "citation_coverage": 0.8181818181818182,
+      "token_f1_short_answers": 0.4769023569023569,
+      "token_f1_n": 9,
+      "invalid_citations_dropped": 42,
+      "invalid_outputs": 1,
+      "answer_seconds": {
+        "median": 43.04,
+        "p95": 94.78
+      }
+    },
+    "hybrid_graph": {
+      "n": 60,
+      "abstention_accuracy": 0.6333333333333333,
+      "abstention_accuracy_unanswerable": 0.9166666666666666,
+      "answered_rate_answerable": 0.5625,
+      "citation_precision_proxy_vs_gold_evidence": 0.6862745098039216,
+      "cited_claims": 51,
+      "citation_coverage": 0.796875,
+      "token_f1_short_answers": 0.4769023569023569,
+      "token_f1_n": 9,
+      "invalid_citations_dropped": 51,
+      "invalid_outputs": 1,
+      "answer_seconds": {
+        "median": 36.92,
+        "p95": 87.08
+      }
+    }
+  },
+  "notes": "citation precision is an automatic proxy vs gold evidence chunks; human correctness ratings pending"
+}

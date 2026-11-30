@@ -1,0 +1,714 @@
+{
+  "n_chunks": {
+    "train": 7736,
+    "validation": 4060,
+    "test": 2736
+  },
+  "positive_chunks": {
+    "train": {
+      "Parties": 105,
+      "Agreement Date": 70,
+      "Effective Date": 71,
+      "Expiration Date": 79,
+      "Renewal Term": 26,
+      "Notice Period To Terminate Renewal": 18,
+      "Governing Law": 70,
+      "Termination For Convenience": 40
+    },
+    "validation": {
+      "Parties": 37,
+      "Agreement Date": 24,
+      "Effective Date": 23,
+      "Expiration Date": 23,
+      "Renewal Term": 14,
+      "Notice Period To Terminate Renewal": 14,
+      "Governing Law": 23,
+      "Termination For Convenience": 12
+    },
+    "test": {
+      "Parties": 37,
+      "Agreement Date": 22,
+      "Effective Date": 29,
+      "Expiration Date": 25,
+      "Renewal Term": 14,
+      "Notice Period To Terminate Renewal": 12,
+      "Governing Law": 29,
+      "Termination For Convenience": 13
+    }
+  },
+  "alignment_coverage": {
+    "all": 0.9836769759450171,
+    "train": 0.9823788546255506,
+    "validation": 0.9875518672199171,
+    "test": 0.9834710743801653
+  },
+  "tfidf": {
+    "params": {
+      "Parties": {
+        "C": 10.0,
+        "threshold": 0.55,
+        "val_f1_at_tuning": 0.8051948051948051,
+        "flag": null,
+        "val_positives": 37
+      },
+      "Agreement Date": {
+        "C": 10.0,
+        "threshold": 0.55,
+        "val_f1_at_tuning": 0.7843137254901961,
+        "flag": null,
+        "val_positives": 24
+      },
+      "Effective Date": {
+        "C": 0.1,
+        "threshold": 0.75,
+        "val_f1_at_tuning": 0.6666666666666666,
+        "flag": null,
+        "val_positives": 23
+      },
+      "Expiration Date": {
+        "C": 10.0,
+        "threshold": 0.65,
+        "val_f1_at_tuning": 0.84,
+        "flag": null,
+        "val_positives": 23
+      },
+      "Renewal Term": {
+        "C": 10.0,
+        "threshold": 0.85,
+        "val_f1_at_tuning": 0.8333333333333333,
+        "flag": null,
+        "val_positives": 14
+      },
+      "Notice Period To Terminate Renewal": {
+        "C": 10.0,
+        "threshold": 0.55,
+        "val_f1_at_tuning": 0.7692307692307692,
+        "flag": null,
+        "val_positives": 14
+      },
+      "Governing Law": {
+        "C": 0.1,
+        "threshold": 0.65,
+        "val_f1_at_tuning": 0.9787234042553191,
+        "flag": null,
+        "val_positives": 23
+      },
+      "Termination For Convenience": {
+        "C": 1.0,
+        "threshold": 0.75,
+        "val_f1_at_tuning": 0.7000000000000001,
+        "flag": null,
+        "val_positives": 12
+      }
+    },
+    "validation": {
+      "macro_f1": 0.7971828380213862,
+      "micro_f1": 0.8071216617210683,
+      "per_category": {
+        "Parties": {
+          "precision": 0.775,
+          "recall": 0.8378378378378378,
+          "f1": 0.8051948051948051,
+          "tp": 31,
+          "fp": 9,
+          "fn": 6,
+          "support": 37
+        },
+        "Agreement Date": {
+          "precision": 0.7407407407407407,
+          "recall": 0.8333333333333334,
+          "f1": 0.7843137254901961,
+          "tp": 20,
+          "fp": 7,
+          "fn": 4,
+          "support": 24
+        },
+        "Effective Date": {
+          "precision": 0.7368421052631579,
+          "recall": 0.6086956521739131,
+          "f1": 0.6666666666666666,
+          "tp": 14,
+          "fp": 5,
+          "fn": 9,
+          "support": 23
+        },
+        "Expiration Date": {
+          "precision": 0.7777777777777778,
+          "recall": 0.9130434782608695,
+          "f1": 0.84,
+          "tp": 21,
+          "fp": 6,
+          "fn": 2,
+          "support": 23
+        },
+        "Renewal Term": {
+          "precision": 1.0,
+          "recall": 0.7142857142857143,
+          "f1": 0.8333333333333333,
+          "tp": 10,
+          "fp": 0,
+          "fn": 4,
+          "support": 14
+        },
+        "Notice Period To Terminate Renewal": {
+          "precision": 0.8333333333333334,
+          "recall": 0.7142857142857143,
+          "f1": 0.7692307692307692,
+          "tp": 10,
+          "fp": 2,
+          "fn": 4,
+          "support": 14
+        },
+        "Governing Law": {
+          "precision": 0.9583333333333334,
+          "recall": 1.0,
+          "f1": 0.9787234042553191,
+          "tp": 23,
+          "fp": 1,
+          "fn": 0,
+          "support": 23
+        },
+        "Termination For Convenience": {
+          "precision": 0.875,
+          "recall": 0.5833333333333334,
+          "f1": 0.7000000000000001,
+          "tp": 7,
+          "fp": 1,
+          "fn": 5,
+          "support": 12
+        }
+      },
+      "end_to_end": {
+        "Parties": {
+          "spans": 115,
+          "found": 99,
+          "misses": 16,
+          "alignment_failures": 3,
+          "span_recall": 0.8608695652173913
+        },
+        "Agreement Date": {
+          "spans": 24,
+          "found": 20,
+          "misses": 4,
+          "alignment_failures": 0,
+          "span_recall": 0.8333333333333334
+        },
+        "Effective Date": {
+          "spans": 23,
+          "found": 14,
+          "misses": 9,
+          "alignment_failures": 0,
+          "span_recall": 0.6086956521739131
+        },
+        "Expiration Date": {
+          "spans": 22,
+          "found": 20,
+          "misses": 2,
+          "alignment_failures": 0,
+          "span_recall": 0.9090909090909091
+        },
+        "Renewal Term": {
+          "spans": 13,
+          "found": 11,
+          "misses": 2,
+          "alignment_failures": 0,
+          "span_recall": 0.8461538461538461
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": 10,
+          "found": 9,
+          "misses": 1,
+          "alignment_failures": 0,
+          "span_recall": 0.9
+        },
+        "Governing Law": {
+          "spans": 23,
+          "found": 23,
+          "misses": 0,
+          "alignment_failures": 0,
+          "span_recall": 1.0
+        },
+        "Termination For Convenience": {
+          "spans": 11,
+          "found": 7,
+          "misses": 4,
+          "alignment_failures": 0,
+          "span_recall": 0.6363636363636364
+        }
+      }
+    },
+    "test": {
+      "macro_f1": 0.6481294326241136,
+      "micro_f1": 0.6565349544072949,
+      "per_category": {
+        "Parties": {
+          "precision": 0.6363636363636364,
+          "recall": 0.5675675675675675,
+          "f1": 0.6000000000000001,
+          "tp": 21,
+          "fp": 12,
+          "fn": 16,
+          "support": 37
+        },
+        "Agreement Date": {
+          "precision": 0.64,
+          "recall": 0.7272727272727273,
+          "f1": 0.6808510638297872,
+          "tp": 16,
+          "fp": 9,
+          "fn": 6,
+          "support": 22
+        },
+        "Effective Date": {
+          "precision": 0.7142857142857143,
+          "recall": 0.5172413793103449,
+          "f1": 0.6000000000000001,
+          "tp": 15,
+          "fp": 6,
+          "fn": 14,
+          "support": 29
+        },
+        "Expiration Date": {
+          "precision": 0.7272727272727273,
+          "recall": 0.64,
+          "f1": 0.6808510638297872,
+          "tp": 16,
+          "fp": 6,
+          "fn": 9,
+          "support": 25
+        },
+        "Renewal Term": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 7,
+          "fp": 0,
+          "fn": 7,
+          "support": 14
+        },
+        "Notice Period To Terminate Renewal": {
+          "precision": 0.875,
+          "recall": 0.5833333333333334,
+          "f1": 0.7000000000000001,
+          "tp": 7,
+          "fp": 1,
+          "fn": 5,
+          "support": 12
+        },
+        "Governing Law": {
+          "precision": 1.0,
+          "recall": 0.7241379310344828,
+          "f1": 0.8400000000000001,
+          "tp": 21,
+          "fp": 0,
+          "fn": 8,
+          "support": 29
+        },
+        "Termination For Convenience": {
+          "precision": 0.45454545454545453,
+          "recall": 0.38461538461538464,
+          "f1": 0.41666666666666663,
+          "tp": 5,
+          "fp": 6,
+          "fn": 8,
+          "support": 13
+        }
+      },
+      "end_to_end": {
+        "Parties": {
+          "spans": 112,
+          "found": 81,
+          "misses": 31,
+          "alignment_failures": 4,
+          "span_recall": 0.7232142857142857
+        },
+        "Agreement Date": {
+          "spans": 22,
+          "found": 16,
+          "misses": 6,
+          "alignment_failures": 0,
+          "span_recall": 0.7272727272727273
+        },
+        "Effective Date": {
+          "spans": 27,
+          "found": 15,
+          "misses": 12,
+          "alignment_failures": 0,
+          "span_recall": 0.5555555555555556
+        },
+        "Expiration Date": {
+          "spans": 24,
+          "found": 15,
+          "misses": 9,
+          "alignment_failures": 0,
+          "span_recall": 0.625
+        },
+        "Renewal Term": {
+          "spans": 12,
+          "found": 8,
+          "misses": 4,
+          "alignment_failures": 0,
+          "span_recall": 0.6666666666666666
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": 10,
+          "found": 6,
+          "misses": 4,
+          "alignment_failures": 0,
+          "span_recall": 0.6
+        },
+        "Governing Law": {
+          "spans": 24,
+          "found": 21,
+          "misses": 3,
+          "alignment_failures": 0,
+          "span_recall": 0.875
+        },
+        "Termination For Convenience": {
+          "spans": 11,
+          "found": 5,
+          "misses": 6,
+          "alignment_failures": 0,
+          "span_recall": 0.45454545454545453
+        }
+      }
+    }
+  },
+  "minilm": {
+    "params": {
+      "Parties": {
+        "C": 1.0,
+        "threshold": 0.75,
+        "val_f1_at_tuning": 0.759493670886076,
+        "flag": null,
+        "val_positives": 37
+      },
+      "Agreement Date": {
+        "C": 1.0,
+        "threshold": 0.9,
+        "val_f1_at_tuning": 0.6341463414634146,
+        "flag": null,
+        "val_positives": 24
+      },
+      "Effective Date": {
+        "C": 1.0,
+        "threshold": 0.9,
+        "val_f1_at_tuning": 0.52,
+        "flag": null,
+        "val_positives": 23
+      },
+      "Expiration Date": {
+        "C": 10.0,
+        "threshold": 0.95,
+        "val_f1_at_tuning": 0.6666666666666666,
+        "flag": null,
+        "val_positives": 23
+      },
+      "Renewal Term": {
+        "C": 10.0,
+        "threshold": 0.65,
+        "val_f1_at_tuning": 0.6470588235294117,
+        "flag": null,
+        "val_positives": 14
+      },
+      "Notice Period To Terminate Renewal": {
+        "C": 10.0,
+        "threshold": 0.75,
+        "val_f1_at_tuning": 0.5454545454545454,
+        "flag": null,
+        "val_positives": 14
+      },
+      "Governing Law": {
+        "C": 10.0,
+        "threshold": 0.95,
+        "val_f1_at_tuning": 0.8333333333333333,
+        "flag": null,
+        "val_positives": 23
+      },
+      "Termination For Convenience": {
+        "C": 0.1,
+        "threshold": 0.9,
+        "val_f1_at_tuning": 0.4761904761904762,
+        "flag": null,
+        "val_positives": 12
+      }
+    },
+    "validation": {
+      "macro_f1": 0.6352929821904905,
+      "micro_f1": 0.6647398843930635,
+      "per_category": {
+        "Parties": {
+          "precision": 0.7142857142857143,
+          "recall": 0.8108108108108109,
+          "f1": 0.759493670886076,
+          "tp": 30,
+          "fp": 12,
+          "fn": 7,
+          "support": 37
+        },
+        "Agreement Date": {
+          "precision": 0.7647058823529411,
+          "recall": 0.5416666666666666,
+          "f1": 0.6341463414634146,
+          "tp": 13,
+          "fp": 4,
+          "fn": 11,
+          "support": 24
+        },
+        "Effective Date": {
+          "precision": 0.48148148148148145,
+          "recall": 0.5652173913043478,
+          "f1": 0.52,
+          "tp": 13,
+          "fp": 14,
+          "fn": 10,
+          "support": 23
+        },
+        "Expiration Date": {
+          "precision": 0.6071428571428571,
+          "recall": 0.7391304347826086,
+          "f1": 0.6666666666666666,
+          "tp": 17,
+          "fp": 11,
+          "fn": 6,
+          "support": 23
+        },
+        "Renewal Term": {
+          "precision": 0.55,
+          "recall": 0.7857142857142857,
+          "f1": 0.6470588235294117,
+          "tp": 11,
+          "fp": 9,
+          "fn": 3,
+          "support": 14
+        },
+        "Notice Period To Terminate Renewal": {
+          "precision": 0.75,
+          "recall": 0.42857142857142855,
+          "f1": 0.5454545454545454,
+          "tp": 6,
+          "fp": 2,
+          "fn": 8,
+          "support": 14
+        },
+        "Governing Law": {
+          "precision": 0.8,
+          "recall": 0.8695652173913043,
+          "f1": 0.8333333333333333,
+          "tp": 20,
+          "fp": 5,
+          "fn": 3,
+          "support": 23
+        },
+        "Termination For Convenience": {
+          "precision": 0.5555555555555556,
+          "recall": 0.4166666666666667,
+          "f1": 0.4761904761904762,
+          "tp": 5,
+          "fp": 4,
+          "fn": 7,
+          "support": 12
+        }
+      },
+      "end_to_end": {
+        "Parties": {
+          "spans": 115,
+          "found": 101,
+          "misses": 14,
+          "alignment_failures": 3,
+          "span_recall": 0.8782608695652174
+        },
+        "Agreement Date": {
+          "spans": 24,
+          "found": 13,
+          "misses": 11,
+          "alignment_failures": 0,
+          "span_recall": 0.5416666666666666
+        },
+        "Effective Date": {
+          "spans": 23,
+          "found": 13,
+          "misses": 10,
+          "alignment_failures": 0,
+          "span_recall": 0.5652173913043478
+        },
+        "Expiration Date": {
+          "spans": 22,
+          "found": 17,
+          "misses": 5,
+          "alignment_failures": 0,
+          "span_recall": 0.7727272727272727
+        },
+        "Renewal Term": {
+          "spans": 13,
+          "found": 12,
+          "misses": 1,
+          "alignment_failures": 0,
+          "span_recall": 0.9230769230769231
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": 10,
+          "found": 6,
+          "misses": 4,
+          "alignment_failures": 0,
+          "span_recall": 0.6
+        },
+        "Governing Law": {
+          "spans": 23,
+          "found": 20,
+          "misses": 3,
+          "alignment_failures": 0,
+          "span_recall": 0.8695652173913043
+        },
+        "Termination For Convenience": {
+          "spans": 11,
+          "found": 5,
+          "misses": 6,
+          "alignment_failures": 0,
+          "span_recall": 0.45454545454545453
+        }
+      }
+    },
+    "test": {
+      "macro_f1": 0.5294751023911544,
+      "micro_f1": 0.4959568733153639,
+      "per_category": {
+        "Parties": {
+          "precision": 0.2571428571428571,
+          "recall": 0.4864864864864865,
+          "f1": 0.33644859813084105,
+          "tp": 18,
+          "fp": 52,
+          "fn": 19,
+          "support": 37
+        },
+        "Agreement Date": {
+          "precision": 0.65,
+          "recall": 0.5909090909090909,
+          "f1": 0.6190476190476191,
+          "tp": 13,
+          "fp": 7,
+          "fn": 9,
+          "support": 22
+        },
+        "Effective Date": {
+          "precision": 0.48148148148148145,
+          "recall": 0.4482758620689655,
+          "f1": 0.4642857142857143,
+          "tp": 13,
+          "fp": 14,
+          "fn": 16,
+          "support": 29
+        },
+        "Expiration Date": {
+          "precision": 0.6111111111111112,
+          "recall": 0.44,
+          "f1": 0.5116279069767442,
+          "tp": 11,
+          "fp": 7,
+          "fn": 14,
+          "support": 25
+        },
+        "Renewal Term": {
+          "precision": 0.5294117647058824,
+          "recall": 0.6428571428571429,
+          "f1": 0.5806451612903226,
+          "tp": 9,
+          "fp": 8,
+          "fn": 5,
+          "support": 14
+        },
+        "Notice Period To Terminate Renewal": {
+          "precision": 0.75,
+          "recall": 0.5,
+          "f1": 0.6,
+          "tp": 6,
+          "fp": 2,
+          "fn": 6,
+          "support": 12
+        },
+        "Governing Law": {
+          "precision": 1.0,
+          "recall": 0.5862068965517241,
+          "f1": 0.7391304347826086,
+          "tp": 17,
+          "fp": 0,
+          "fn": 12,
+          "support": 29
+        },
+        "Termination For Convenience": {
+          "precision": 0.38461538461538464,
+          "recall": 0.38461538461538464,
+          "f1": 0.38461538461538464,
+          "tp": 5,
+          "fp": 8,
+          "fn": 8,
+          "support": 13
+        }
+      },
+      "end_to_end": {
+        "Parties": {
+          "spans": 112,
+          "found": 69,
+          "misses": 43,
+          "alignment_failures": 4,
+          "span_recall": 0.6160714285714286
+        },
+        "Agreement Date": {
+          "spans": 22,
+          "found": 13,
+          "misses": 9,
+          "alignment_failures": 0,
+          "span_recall": 0.5909090909090909
+        },
+        "Effective Date": {
+          "spans": 27,
+          "found": 13,
+          "misses": 14,
+          "alignment_failures": 0,
+          "span_recall": 0.48148148148148145
+        },
+        "Expiration Date": {
+          "spans": 24,
+          "found": 11,
+          "misses": 13,
+          "alignment_failures": 0,
+          "span_recall": 0.4583333333333333
+        },
+        "Renewal Term": {
+          "spans": 12,
+          "found": 8,
+          "misses": 4,
+          "alignment_failures": 0,
+          "span_recall": 0.6666666666666666
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": 10,
+          "found": 5,
+          "misses": 5,
+          "alignment_failures": 0,
+          "span_recall": 0.5
+        },
+        "Governing Law": {
+          "spans": 24,
+          "found": 17,
+          "misses": 7,
+          "alignment_failures": 0,
+          "span_recall": 0.7083333333333334
+        },
+        "Termination For Convenience": {
+          "spans": 11,
+          "found": 5,
+          "misses": 6,
+          "alignment_failures": 0,
+          "span_recall": 0.45454545454545453
+        }
+      }
+    }
+  },
+  "tuning_rule": "fit on train only; C and threshold chosen on validation F1; test evaluated once",
+  "flagged_low_support": {
+    "tfidf": [],
+    "minilm": []
+  }
+}

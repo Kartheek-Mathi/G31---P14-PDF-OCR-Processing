@@ -1,0 +1,1202 @@
+[
+  {
+    "item": 1,
+    "qid": "tes-011",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 2,
+    "qid": "tes-032",
+    "system": "hybrid"
+  },
+  {
+    "item": 3,
+    "qid": "tes-054",
+    "system": "bm25"
+  },
+  {
+    "item": 4,
+    "qid": "tes-046",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 5,
+    "qid": "tes-003",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 6,
+    "qid": "tes-037",
+    "system": "hybrid"
+  },
+  {
+    "item": 7,
+    "qid": "tes-057",
+    "system": "bm25"
+  },
+  {
+    "item": 8,
+    "qid": "tes-006",
+    "system": "hybrid"
+  },
+  {
+    "item": 9,
+    "qid": "tes-040",
+    "system": "hybrid"
+  },
+  {
+    "item": 10,
+    "qid": "tes-010",
+    "system": "hybrid"
+  },
+  {
+    "item": 11,
+    "qid": "tes-018",
+    "system": "hybrid"
+  },
+  {
+    "item": 12,
+    "qid": "tes-016",
+    "system": "dense"
+  },
+  {
+    "item": 13,
+    "qid": "tes-001",
+    "system": "bm25"
+  },
+  {
+    "item": 14,
+    "qid": "tes-013",
+    "system": "hybrid"
+  },
+  {
+    "item": 15,
+    "qid": "tes-041",
+    "system": "dense"
+  },
+  {
+    "item": 16,
+    "qid": "tes-013",
+    "system": "bm25"
+  },
+  {
+    "item": 17,
+    "qid": "tes-055",
+    "system": "bm25"
+  },
+  {
+    "item": 18,
+    "qid": "tes-041",
+    "system": "bm25"
+  },
+  {
+    "item": 19,
+    "qid": "tes-035",
+    "system": "dense"
+  },
+  {
+    "item": 20,
+    "qid": "tes-053",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 21,
+    "qid": "tes-026",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 22,
+    "qid": "tes-021",
+    "system": "hybrid"
+  },
+  {
+    "item": 23,
+    "qid": "tes-048",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 24,
+    "qid": "tes-010",
+    "system": "bm25"
+  },
+  {
+    "item": 25,
+    "qid": "tes-047",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 26,
+    "qid": "tes-036",
+    "system": "dense"
+  },
+  {
+    "item": 27,
+    "qid": "tes-024",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 28,
+    "qid": "tes-050",
+    "system": "bm25"
+  },
+  {
+    "item": 29,
+    "qid": "tes-050",
+    "system": "dense"
+  },
+  {
+    "item": 30,
+    "qid": "tes-035",
+    "system": "hybrid"
+  },
+  {
+    "item": 31,
+    "qid": "tes-006",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 32,
+    "qid": "tes-025",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 33,
+    "qid": "tes-010",
+    "system": "dense"
+  },
+  {
+    "item": 34,
+    "qid": "tes-005",
+    "system": "hybrid"
+  },
+  {
+    "item": 35,
+    "qid": "tes-002",
+    "system": "bm25"
+  },
+  {
+    "item": 36,
+    "qid": "tes-056",
+    "system": "dense"
+  },
+  {
+    "item": 37,
+    "qid": "tes-011",
+    "system": "dense"
+  },
+  {
+    "item": 38,
+    "qid": "tes-034",
+    "system": "bm25"
+  },
+  {
+    "item": 39,
+    "qid": "tes-019",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 40,
+    "qid": "tes-008",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 41,
+    "qid": "tes-022",
+    "system": "bm25"
+  },
+  {
+    "item": 42,
+    "qid": "tes-020",
+    "system": "bm25"
+  },
+  {
+    "item": 43,
+    "qid": "tes-029",
+    "system": "hybrid"
+  },
+  {
+    "item": 44,
+    "qid": "tes-060",
+    "system": "bm25"
+  },
+  {
+    "item": 45,
+    "qid": "tes-040",
+    "system": "bm25"
+  },
+  {
+    "item": 46,
+    "qid": "tes-018",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 47,
+    "qid": "tes-039",
+    "system": "bm25"
+  },
+  {
+    "item": 48,
+    "qid": "tes-033",
+    "system": "dense"
+  },
+  {
+    "item": 49,
+    "qid": "tes-017",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 50,
+    "qid": "tes-051",
+    "system": "dense"
+  },
+  {
+    "item": 51,
+    "qid": "tes-013",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 52,
+    "qid": "tes-038",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 53,
+    "qid": "tes-039",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 54,
+    "qid": "tes-020",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 55,
+    "qid": "tes-033",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 56,
+    "qid": "tes-012",
+    "system": "dense"
+  },
+  {
+    "item": 57,
+    "qid": "tes-009",
+    "system": "hybrid"
+  },
+  {
+    "item": 58,
+    "qid": "tes-004",
+    "system": "bm25"
+  },
+  {
+    "item": 59,
+    "qid": "tes-039",
+    "system": "hybrid"
+  },
+  {
+    "item": 60,
+    "qid": "tes-036",
+    "system": "hybrid"
+  },
+  {
+    "item": 61,
+    "qid": "tes-048",
+    "system": "bm25"
+  },
+  {
+    "item": 62,
+    "qid": "tes-003",
+    "system": "bm25"
+  },
+  {
+    "item": 63,
+    "qid": "tes-017",
+    "system": "dense"
+  },
+  {
+    "item": 64,
+    "qid": "tes-014",
+    "system": "bm25"
+  },
+  {
+    "item": 65,
+    "qid": "tes-055",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 66,
+    "qid": "tes-029",
+    "system": "bm25"
+  },
+  {
+    "item": 67,
+    "qid": "tes-057",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 68,
+    "qid": "tes-052",
+    "system": "bm25"
+  },
+  {
+    "item": 69,
+    "qid": "tes-035",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 70,
+    "qid": "tes-009",
+    "system": "bm25"
+  },
+  {
+    "item": 71,
+    "qid": "tes-027",
+    "system": "dense"
+  },
+  {
+    "item": 72,
+    "qid": "tes-032",
+    "system": "dense"
+  },
+  {
+    "item": 73,
+    "qid": "tes-002",
+    "system": "dense"
+  },
+  {
+    "item": 74,
+    "qid": "tes-042",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 75,
+    "qid": "tes-008",
+    "system": "dense"
+  },
+  {
+    "item": 76,
+    "qid": "tes-053",
+    "system": "dense"
+  },
+  {
+    "item": 77,
+    "qid": "tes-028",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 78,
+    "qid": "tes-056",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 79,
+    "qid": "tes-027",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 80,
+    "qid": "tes-057",
+    "system": "hybrid"
+  },
+  {
+    "item": 81,
+    "qid": "tes-027",
+    "system": "hybrid"
+  },
+  {
+    "item": 82,
+    "qid": "tes-008",
+    "system": "bm25"
+  },
+  {
+    "item": 83,
+    "qid": "tes-026",
+    "system": "hybrid"
+  },
+  {
+    "item": 84,
+    "qid": "tes-039",
+    "system": "dense"
+  },
+  {
+    "item": 85,
+    "qid": "tes-042",
+    "system": "bm25"
+  },
+  {
+    "item": 86,
+    "qid": "tes-029",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 87,
+    "qid": "tes-050",
+    "system": "hybrid"
+  },
+  {
+    "item": 88,
+    "qid": "tes-015",
+    "system": "hybrid"
+  },
+  {
+    "item": 89,
+    "qid": "tes-013",
+    "system": "dense"
+  },
+  {
+    "item": 90,
+    "qid": "tes-046",
+    "system": "hybrid"
+  },
+  {
+    "item": 91,
+    "qid": "tes-034",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 92,
+    "qid": "tes-031",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 93,
+    "qid": "tes-042",
+    "system": "dense"
+  },
+  {
+    "item": 94,
+    "qid": "tes-025",
+    "system": "dense"
+  },
+  {
+    "item": 95,
+    "qid": "tes-043",
+    "system": "bm25"
+  },
+  {
+    "item": 96,
+    "qid": "tes-022",
+    "system": "dense"
+  },
+  {
+    "item": 97,
+    "qid": "tes-001",
+    "system": "hybrid"
+  },
+  {
+    "item": 98,
+    "qid": "tes-016",
+    "system": "bm25"
+  },
+  {
+    "item": 99,
+    "qid": "tes-058",
+    "system": "dense"
+  },
+  {
+    "item": 100,
+    "qid": "tes-014",
+    "system": "dense"
+  },
+  {
+    "item": 101,
+    "qid": "tes-044",
+    "system": "hybrid"
+  },
+  {
+    "item": 102,
+    "qid": "tes-030",
+    "system": "dense"
+  },
+  {
+    "item": 103,
+    "qid": "tes-051",
+    "system": "bm25"
+  },
+  {
+    "item": 104,
+    "qid": "tes-028",
+    "system": "dense"
+  },
+  {
+    "item": 105,
+    "qid": "tes-035",
+    "system": "bm25"
+  },
+  {
+    "item": 106,
+    "qid": "tes-001",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 107,
+    "qid": "tes-059",
+    "system": "hybrid"
+  },
+  {
+    "item": 108,
+    "qid": "tes-057",
+    "system": "dense"
+  },
+  {
+    "item": 109,
+    "qid": "tes-054",
+    "system": "dense"
+  },
+  {
+    "item": 110,
+    "qid": "tes-050",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 111,
+    "qid": "tes-007",
+    "system": "bm25"
+  },
+  {
+    "item": 112,
+    "qid": "tes-044",
+    "system": "dense"
+  },
+  {
+    "item": 113,
+    "qid": "tes-034",
+    "system": "dense"
+  },
+  {
+    "item": 114,
+    "qid": "tes-002",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 115,
+    "qid": "tes-051",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 116,
+    "qid": "tes-018",
+    "system": "dense"
+  },
+  {
+    "item": 117,
+    "qid": "tes-038",
+    "system": "hybrid"
+  },
+  {
+    "item": 118,
+    "qid": "tes-045",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 119,
+    "qid": "tes-017",
+    "system": "bm25"
+  },
+  {
+    "item": 120,
+    "qid": "tes-027",
+    "system": "bm25"
+  },
+  {
+    "item": 121,
+    "qid": "tes-043",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 122,
+    "qid": "tes-037",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 123,
+    "qid": "tes-006",
+    "system": "dense"
+  },
+  {
+    "item": 124,
+    "qid": "tes-004",
+    "system": "dense"
+  },
+  {
+    "item": 125,
+    "qid": "tes-023",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 126,
+    "qid": "tes-015",
+    "system": "bm25"
+  },
+  {
+    "item": 127,
+    "qid": "tes-028",
+    "system": "bm25"
+  },
+  {
+    "item": 128,
+    "qid": "tes-023",
+    "system": "dense"
+  },
+  {
+    "item": 129,
+    "qid": "tes-004",
+    "system": "hybrid"
+  },
+  {
+    "item": 130,
+    "qid": "tes-041",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 131,
+    "qid": "tes-007",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 132,
+    "qid": "tes-007",
+    "system": "hybrid"
+  },
+  {
+    "item": 133,
+    "qid": "tes-003",
+    "system": "hybrid"
+  },
+  {
+    "item": 134,
+    "qid": "tes-059",
+    "system": "dense"
+  },
+  {
+    "item": 135,
+    "qid": "tes-049",
+    "system": "bm25"
+  },
+  {
+    "item": 136,
+    "qid": "tes-026",
+    "system": "dense"
+  },
+  {
+    "item": 137,
+    "qid": "tes-056",
+    "system": "bm25"
+  },
+  {
+    "item": 138,
+    "qid": "tes-006",
+    "system": "bm25"
+  },
+  {
+    "item": 139,
+    "qid": "tes-052",
+    "system": "hybrid"
+  },
+  {
+    "item": 140,
+    "qid": "tes-002",
+    "system": "hybrid"
+  },
+  {
+    "item": 141,
+    "qid": "tes-007",
+    "system": "dense"
+  },
+  {
+    "item": 142,
+    "qid": "tes-058",
+    "system": "hybrid"
+  },
+  {
+    "item": 143,
+    "qid": "tes-022",
+    "system": "hybrid"
+  },
+  {
+    "item": 144,
+    "qid": "tes-012",
+    "system": "bm25"
+  },
+  {
+    "item": 145,
+    "qid": "tes-059",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 146,
+    "qid": "tes-046",
+    "system": "dense"
+  },
+  {
+    "item": 147,
+    "qid": "tes-049",
+    "system": "hybrid"
+  },
+  {
+    "item": 148,
+    "qid": "tes-019",
+    "system": "hybrid"
+  },
+  {
+    "item": 149,
+    "qid": "tes-019",
+    "system": "bm25"
+  },
+  {
+    "item": 150,
+    "qid": "tes-047",
+    "system": "bm25"
+  },
+  {
+    "item": 151,
+    "qid": "tes-032",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 152,
+    "qid": "tes-031",
+    "system": "hybrid"
+  },
+  {
+    "item": 153,
+    "qid": "tes-060",
+    "system": "hybrid"
+  },
+  {
+    "item": 154,
+    "qid": "tes-021",
+    "system": "bm25"
+  },
+  {
+    "item": 155,
+    "qid": "tes-005",
+    "system": "dense"
+  },
+  {
+    "item": 156,
+    "qid": "tes-056",
+    "system": "hybrid"
+  },
+  {
+    "item": 157,
+    "qid": "tes-021",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 158,
+    "qid": "tes-015",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 159,
+    "qid": "tes-044",
+    "system": "bm25"
+  },
+  {
+    "item": 160,
+    "qid": "tes-060",
+    "system": "dense"
+  },
+  {
+    "item": 161,
+    "qid": "tes-036",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 162,
+    "qid": "tes-014",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 163,
+    "qid": "tes-012",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 164,
+    "qid": "tes-009",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 165,
+    "qid": "tes-051",
+    "system": "hybrid"
+  },
+  {
+    "item": 166,
+    "qid": "tes-048",
+    "system": "dense"
+  },
+  {
+    "item": 167,
+    "qid": "tes-033",
+    "system": "hybrid"
+  },
+  {
+    "item": 168,
+    "qid": "tes-028",
+    "system": "hybrid"
+  },
+  {
+    "item": 169,
+    "qid": "tes-011",
+    "system": "hybrid"
+  },
+  {
+    "item": 170,
+    "qid": "tes-010",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 171,
+    "qid": "tes-011",
+    "system": "bm25"
+  },
+  {
+    "item": 172,
+    "qid": "tes-019",
+    "system": "dense"
+  },
+  {
+    "item": 173,
+    "qid": "tes-030",
+    "system": "hybrid"
+  },
+  {
+    "item": 174,
+    "qid": "tes-049",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 175,
+    "qid": "tes-048",
+    "system": "hybrid"
+  },
+  {
+    "item": 176,
+    "qid": "tes-058",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 177,
+    "qid": "tes-020",
+    "system": "dense"
+  },
+  {
+    "item": 178,
+    "qid": "tes-059",
+    "system": "bm25"
+  },
+  {
+    "item": 179,
+    "qid": "tes-016",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 180,
+    "qid": "tes-045",
+    "system": "dense"
+  },
+  {
+    "item": 181,
+    "qid": "tes-041",
+    "system": "hybrid"
+  },
+  {
+    "item": 182,
+    "qid": "tes-024",
+    "system": "bm25"
+  },
+  {
+    "item": 183,
+    "qid": "tes-016",
+    "system": "hybrid"
+  },
+  {
+    "item": 184,
+    "qid": "tes-043",
+    "system": "dense"
+  },
+  {
+    "item": 185,
+    "qid": "tes-003",
+    "system": "dense"
+  },
+  {
+    "item": 186,
+    "qid": "tes-053",
+    "system": "bm25"
+  },
+  {
+    "item": 187,
+    "qid": "tes-054",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 188,
+    "qid": "tes-009",
+    "system": "dense"
+  },
+  {
+    "item": 189,
+    "qid": "tes-044",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 190,
+    "qid": "tes-021",
+    "system": "dense"
+  },
+  {
+    "item": 191,
+    "qid": "tes-038",
+    "system": "bm25"
+  },
+  {
+    "item": 192,
+    "qid": "tes-045",
+    "system": "bm25"
+  },
+  {
+    "item": 193,
+    "qid": "tes-052",
+    "system": "dense"
+  },
+  {
+    "item": 194,
+    "qid": "tes-022",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 195,
+    "qid": "tes-032",
+    "system": "bm25"
+  },
+  {
+    "item": 196,
+    "qid": "tes-020",
+    "system": "hybrid"
+  },
+  {
+    "item": 197,
+    "qid": "tes-043",
+    "system": "hybrid"
+  },
+  {
+    "item": 198,
+    "qid": "tes-049",
+    "system": "dense"
+  },
+  {
+    "item": 199,
+    "qid": "tes-025",
+    "system": "bm25"
+  },
+  {
+    "item": 200,
+    "qid": "tes-004",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 201,
+    "qid": "tes-005",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 202,
+    "qid": "tes-037",
+    "system": "bm25"
+  },
+  {
+    "item": 203,
+    "qid": "tes-014",
+    "system": "hybrid"
+  },
+  {
+    "item": 204,
+    "qid": "tes-053",
+    "system": "hybrid"
+  },
+  {
+    "item": 205,
+    "qid": "tes-024",
+    "system": "dense"
+  },
+  {
+    "item": 206,
+    "qid": "tes-058",
+    "system": "bm25"
+  },
+  {
+    "item": 207,
+    "qid": "tes-001",
+    "system": "dense"
+  },
+  {
+    "item": 208,
+    "qid": "tes-029",
+    "system": "dense"
+  },
+  {
+    "item": 209,
+    "qid": "tes-034",
+    "system": "hybrid"
+  },
+  {
+    "item": 210,
+    "qid": "tes-040",
+    "system": "dense"
+  },
+  {
+    "item": 211,
+    "qid": "tes-023",
+    "system": "bm25"
+  },
+  {
+    "item": 212,
+    "qid": "tes-023",
+    "system": "hybrid"
+  },
+  {
+    "item": 213,
+    "qid": "tes-030",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 214,
+    "qid": "tes-060",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 215,
+    "qid": "tes-037",
+    "system": "dense"
+  },
+  {
+    "item": 216,
+    "qid": "tes-024",
+    "system": "hybrid"
+  },
+  {
+    "item": 217,
+    "qid": "tes-031",
+    "system": "dense"
+  },
+  {
+    "item": 218,
+    "qid": "tes-055",
+    "system": "hybrid"
+  },
+  {
+    "item": 219,
+    "qid": "tes-025",
+    "system": "hybrid"
+  },
+  {
+    "item": 220,
+    "qid": "tes-047",
+    "system": "dense"
+  },
+  {
+    "item": 221,
+    "qid": "tes-018",
+    "system": "bm25"
+  },
+  {
+    "item": 222,
+    "qid": "tes-031",
+    "system": "bm25"
+  },
+  {
+    "item": 223,
+    "qid": "tes-046",
+    "system": "bm25"
+  },
+  {
+    "item": 224,
+    "qid": "tes-008",
+    "system": "hybrid"
+  },
+  {
+    "item": 225,
+    "qid": "tes-038",
+    "system": "dense"
+  },
+  {
+    "item": 226,
+    "qid": "tes-040",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 227,
+    "qid": "tes-012",
+    "system": "hybrid"
+  },
+  {
+    "item": 228,
+    "qid": "tes-055",
+    "system": "dense"
+  },
+  {
+    "item": 229,
+    "qid": "tes-030",
+    "system": "bm25"
+  },
+  {
+    "item": 230,
+    "qid": "tes-033",
+    "system": "bm25"
+  },
+  {
+    "item": 231,
+    "qid": "tes-036",
+    "system": "bm25"
+  },
+  {
+    "item": 232,
+    "qid": "tes-026",
+    "system": "bm25"
+  },
+  {
+    "item": 233,
+    "qid": "tes-005",
+    "system": "bm25"
+  },
+  {
+    "item": 234,
+    "qid": "tes-015",
+    "system": "dense"
+  },
+  {
+    "item": 235,
+    "qid": "tes-017",
+    "system": "hybrid"
+  },
+  {
+    "item": 236,
+    "qid": "tes-054",
+    "system": "hybrid"
+  },
+  {
+    "item": 237,
+    "qid": "tes-052",
+    "system": "hybrid_graph"
+  },
+  {
+    "item": 238,
+    "qid": "tes-042",
+    "system": "hybrid"
+  },
+  {
+    "item": 239,
+    "qid": "tes-047",
+    "system": "hybrid"
+  },
+  {
+    "item": 240,
+    "qid": "tes-045",
+    "system": "hybrid"
+  }
+]

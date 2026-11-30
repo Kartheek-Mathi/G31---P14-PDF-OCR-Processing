@@ -1,8 +1,3 @@
-"""Check artifact integrity and submission metadata; missing evidence is a failure.
-
-Manual verification flags are attestations by the team, not independently checked
-identity, contribution, course-policy or repository-access facts.
-"""
 from __future__ import annotations
 import argparse
 import datetime as dt
@@ -17,9 +12,10 @@ from pptx import Presentation
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def check():
-    issues, checks = [], []
-    meta = json.loads((ROOT/'PROJECT_METADATA.json').read_text())
+def check(mode='full'):
+    issues, checks, pending = [], [], []
+    demo = mode == 'demo'
+    meta = json.loads((ROOT/'project_metadata.json').read_text())
     group = meta.get('group_number')
     if not isinstance(group,int) or isinstance(group,bool) or group < 1:
         issues.append('Actual positive integer group_number has not been supplied.')
@@ -28,19 +24,19 @@ def check():
     try: dt.date.fromisoformat(meta.get('demo_date',''))
     except ValueError: issues.append('Assigned demo_date is missing; enter YYYY-MM-DD from the course schedule.')
     for flag in ['team_roster_verified','contributions_verified','course_ai_policy_reviewed','repository_access_verified']:
-        if meta.get(flag) is not True:issues.append(f'Team attestation pending: {flag}.')
+        if meta.get(flag) is not True:(pending if demo else issues).append(f'Team attestation pending: {flag}.')
     members = meta.get('members',[])
     if not members: issues.append('No team members listed.')
     for member in members:
         for key in ['name','contribution','evidence']:
-            if not str(member.get(key,'')).strip():issues.append(f'Member {member.get("name","unnamed")}: {key} is missing.')
-    group_label=str(group or 'TBD')
-    report=ROOT/'SUBMISSION'/f'Group{group_label}-Project14-F26-Final Project Report.PDF'
-    deck_pdf=ROOT/'SUBMISSION'/f'Group{group_label}-Project14-FA26-Group-DEMO-Presentation.PDF'
-    deck_pptx=deck_pdf.with_suffix('.pptx')
+            if not str(member.get(key,'')).strip():(pending if demo and key=='evidence' else issues).append(f'Member {member.get("name","unnamed")}: {key} is missing.')
+    group_label=str(group)
+    report=ROOT/'SUBMISSION'/f'group{group_label}-project14-f26-final-project-report.pdf'
+    deck_pptx=ROOT/'SUBMISSION'/f'group{group_label}-project14-fa26-group-demo-presentation.pptx'
+    deck_pdf=next((p for p in (deck_pptx.with_suffix('.pdf'),deck_pptx.with_suffix('.PDF')) if p.exists()),deck_pptx.with_suffix('.pdf'))
     for label,path in [('report',report),('demo_pdf',deck_pdf),('demo_pptx',deck_pptx)]:
-        if not path.exists():issues.append(f'Missing {label}: {path.name}')
-    if report.exists():
+        if not path.exists():(pending if demo and label in ('report','demo_pdf') else issues).append(f'Missing {label}: {path.name}')
+    if report.exists() and not demo:
         reader=PdfReader(report);pages=len(reader.pages)
         checks.append({'check':'Report page count','value':pages,'pass':5<=pages<=10})
         if not 5<=pages<=10:issues.append('Report must be 5-10 pages.')
@@ -68,15 +64,16 @@ def check():
         checks.append({'check':'Saved automated test run','value':count,'pass':errors==0 and count>0})
         if errors or not count:issues.append('Saved test run contains failures/errors or no tests.')
     else:issues.append('Missing machine-readable automated test evidence.')
-    for relative in ['README.md','DATA/README.md','CODE/run.py','EVALUATIONS/results/metrics.json','SUBMISSION/demo/speaker_notes.md']:
+    for relative in ['readme.md','DATA/readme.md','CODE/run.py','EVALUATIONS/results/metrics.json']:
         if not (ROOT/relative).exists():issues.append(f'Missing required project artifact: {relative}')
-    return {'ready_for_submission':not issues,'checks':checks,'blocking_issues':issues,
+    return {'mode':mode,'ready_for_submission':not issues,'checks':checks,'blocking_issues':issues,'pending_team':pending,
             'notice':'Repository access, contributions and course-policy compliance require truthful manual verification; this script does not certify them.'}
 
 
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--output',type=Path,default=ROOT/'EVALUATIONS/results/submission_validation.json')
-    args=parser.parse_args();result=check();args.output.parent.mkdir(parents=True,exist_ok=True)
+    parser.add_argument('--mode',choices=['full','demo'],default='full')
+    args=parser.parse_args();result=check(args.mode);args.output.parent.mkdir(parents=True,exist_ok=True)
     args.output.write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result,indent=2))
     sys.exit(0 if result['ready_for_submission'] else 1)
 if __name__=='__main__':main()

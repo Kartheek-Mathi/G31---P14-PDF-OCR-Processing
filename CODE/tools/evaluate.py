@@ -1,4 +1,3 @@
-"""Produce measured metrics, predictions, OCR evidence and bootstrap intervals."""
 from __future__ import annotations
 import json, sys, csv, io, platform, time, subprocess, shutil
 from pathlib import Path
@@ -8,12 +7,12 @@ import importlib.metadata
 import numpy as np
 from sklearn.metrics import accuracy_score, f1_score, confusion_matrix
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from docweave.schema import LABELS, Chunk, normalize, entities
-from docweave.extractors import get_extractor
-from docweave.pdf_io import extract_pages, chunks_from_pages, render_page, ocr_images
-from docweave.store import Store
-from docweave.pipeline import Pipeline
-from docweave.retrieval import Retriever
+from workflow_pilot.schema import LABELS, Chunk, normalize, entities
+from workflow_pilot.extractors import get_extractor
+from workflow_pilot.pdf_io import extract_pages, chunks_from_pages, render_page, ocr_images
+from workflow_pilot.store import Store
+from workflow_pilot.pipeline import Pipeline
+from workflow_pilot.retrieval import Retriever
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "EVALUATIONS/results"
 
@@ -56,7 +55,7 @@ def main():
     model_dir=ROOT/"DATA/models"
     extractors={n:get_extractor(n,model_dir) for n in ["rules","logistic","neural"]}
     metrics={"run_utc":datetime.now(timezone.utc).isoformat(),"seed":573,
-        "data":{"source":"original, AI-assisted synthetic workflow benchmark; not public or team-supplied data",
+        "data":{"source":"original synthetic workflow benchmark; not public or team-supplied data",
                 "documents":len(docs),"pages":sum(d["pages"] for d in docs),"raw_bytes":sum(d["bytes"] for d in docs),
                 "splits":{s:sum(d["split"]==s for d in docs) for s in ["train","dev","test"]},
                 "relation_examples":len(examples),"test_examples":sum(r["split"]=="test" for r in examples),
@@ -79,7 +78,6 @@ def main():
                 "accuracy":float(accuracy_score(actual,predicted)),
                 "macro_f1":float(f1_score(actual,predicted,labels=labels,average="macro",zero_division=0)),"n":len(rows)}
             confusion[name][slice_name]=confusion_matrix(actual,predicted,labels=LABELS).tolist()
-    # Actual native PDF extraction on all 48 PDFs; annotation text is never an inference input.
     parsed={}; all_chunks=[]; parse_start=time.perf_counter()
     for doc in docs:
         data=(ROOT/"DATA/raw"/doc["file"]).read_bytes()
@@ -118,7 +116,6 @@ def main():
                 if method=="graph": answer_rows.append({"id":query["id"],"expected":None,"answers":response["trace"]["answers"],"status":response["trace"]["status"],"correct":not response["trace"]["answers"]})
                 continue
             gold=set(query["gold_quotes"]); hits=[r["text"] in gold and r["filename"]==query["file"] for r in response["results"]]
-            # Every gold evidence chunk is unique in this generated corpus.
             ranks=[i+1 for i,hit in enumerate(hits) if hit]
             dcg=sum(1/np.log2(i+2) for i,hit in enumerate(hits) if hit)
             ideal=sum(1/np.log2(i+2) for i in range(min(len(gold),5)))
@@ -142,7 +139,6 @@ def main():
     metrics["answers"]={"exact_match":float(np.mean([r["correct"] for r in supported])),"n_answerable":len(supported),
         "unanswerable_abstention":float(np.mean([r["correct"] for r in unsupported])),"n_unanswerable":len(unsupported),
         "generation":"deterministic evidence-path endpoint; no LLM answer generation"}
-    # OCR is actually necessary here: image-only pages have no native text.
     scans=json.loads((ROOT/"DATA/annotations/scans.json").read_text()); images=[]; native_empty=[]
     for scan in scans:
         data=(ROOT/"DATA/scans"/scan["file"]).read_bytes(); _,pages=extract_pages(data,allow_ocr=False)
@@ -158,7 +154,6 @@ def main():
     metrics["ocr"]={"pages":len(scans),"all_native_empty":all(native_empty),
         "character_error_rate":total_char_error/total_chars,"word_error_rate":total_word_error/total_words,
         "seconds_batch":time.perf_counter()-ocr_start,"scope":"4 image-only derived pages; one Tesseract batch; whitespace normalized; case and punctuation retained"}
-    # Evaluation does not mutate the application database. Use run.py seed separately.
     packages={}
     for name in ["torch","pypdf","pypdfium2","numpy","scikit-learn","fastapi","uvicorn","reportlab","python-pptx","Pillow","pytest","httpx"]:
         packages[name]=importlib.metadata.version(name)

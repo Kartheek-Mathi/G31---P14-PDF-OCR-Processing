@@ -1,0 +1,28 @@
+{
+  "status": "ok",
+  "relations_loaded": {
+    "llm": 125,
+    "llm-noalias": 125,
+    "rules": 126,
+    "rules-noalias": 126
+  },
+  "parity_sqlite_vs_neo4j": {
+    "llm": {
+      "seeds": 20,
+      "equal": 20
+    },
+    "llm-noalias": {
+      "seeds": 20,
+      "equal": 20
+    },
+    "rules": {
+      "seeds": 20,
+      "equal": 20
+    },
+    "rules-noalias": {
+      "seeds": 20,
+      "equal": 20
+    }
+  },
+  "image": "neo4j:5.26-community"
+}

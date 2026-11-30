@@ -1,0 +1,257 @@
+{
+  "method": "NFKC+casefold+whitespace exact substring, else rapidfuzz partial_ratio>=90, else failed (failures count as end-to-end misses)",
+  "coverage": {
+    "all": {
+      "Parties": {
+        "total": 550,
+        "exact": 496,
+        "fuzzy": 35,
+        "failed": 19,
+        "coverage": 0.9654545454545455
+      },
+      "Agreement Date": {
+        "total": 115,
+        "exact": 104,
+        "fuzzy": 11,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Effective Date": {
+        "total": 120,
+        "exact": 98,
+        "fuzzy": 22,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Expiration Date": {
+        "total": 119,
+        "exact": 73,
+        "fuzzy": 46,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Renewal Term": {
+        "total": 49,
+        "exact": 35,
+        "fuzzy": 14,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Notice Period To Terminate Renewal": {
+        "total": 35,
+        "exact": 23,
+        "fuzzy": 12,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Governing Law": {
+        "total": 114,
+        "exact": 105,
+        "fuzzy": 9,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Termination For Convenience": {
+        "total": 62,
+        "exact": 48,
+        "fuzzy": 14,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "_overall": {
+        "total": 1164,
+        "aligned": 1145,
+        "coverage": 0.9836769759450171
+      }
+    },
+    "train": {
+      "Parties": {
+        "total": 323,
+        "exact": 294,
+        "fuzzy": 17,
+        "failed": 12,
+        "coverage": 0.9628482972136223
+      },
+      "Agreement Date": {
+        "total": 69,
+        "exact": 63,
+        "fuzzy": 6,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Effective Date": {
+        "total": 70,
+        "exact": 54,
+        "fuzzy": 16,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Expiration Date": {
+        "total": 73,
+        "exact": 49,
+        "fuzzy": 24,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Renewal Term": {
+        "total": 24,
+        "exact": 22,
+        "fuzzy": 2,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Notice Period To Terminate Renewal": {
+        "total": 15,
+        "exact": 10,
+        "fuzzy": 5,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Governing Law": {
+        "total": 67,
+        "exact": 61,
+        "fuzzy": 6,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Termination For Convenience": {
+        "total": 40,
+        "exact": 31,
+        "fuzzy": 9,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "_overall": {
+        "total": 681,
+        "aligned": 669,
+        "coverage": 0.9823788546255506
+      }
+    },
+    "validation": {
+      "Parties": {
+        "total": 115,
+        "exact": 101,
+        "fuzzy": 11,
+        "failed": 3,
+        "coverage": 0.9739130434782609
+      },
+      "Agreement Date": {
+        "total": 24,
+        "exact": 20,
+        "fuzzy": 4,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Effective Date": {
+        "total": 23,
+        "exact": 20,
+        "fuzzy": 3,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Expiration Date": {
+        "total": 22,
+        "exact": 9,
+        "fuzzy": 13,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Renewal Term": {
+        "total": 13,
+        "exact": 6,
+        "fuzzy": 7,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Notice Period To Terminate Renewal": {
+        "total": 10,
+        "exact": 6,
+        "fuzzy": 4,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Governing Law": {
+        "total": 23,
+        "exact": 21,
+        "fuzzy": 2,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Termination For Convenience": {
+        "total": 11,
+        "exact": 9,
+        "fuzzy": 2,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "_overall": {
+        "total": 241,
+        "aligned": 238,
+        "coverage": 0.9875518672199171
+      }
+    },
+    "test": {
+      "Parties": {
+        "total": 112,
+        "exact": 101,
+        "fuzzy": 7,
+        "failed": 4,
+        "coverage": 0.9642857142857143
+      },
+      "Agreement Date": {
+        "total": 22,
+        "exact": 21,
+        "fuzzy": 1,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Effective Date": {
+        "total": 27,
+        "exact": 24,
+        "fuzzy": 3,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Expiration Date": {
+        "total": 24,
+        "exact": 15,
+        "fuzzy": 9,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Renewal Term": {
+        "total": 12,
+        "exact": 7,
+        "fuzzy": 5,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Notice Period To Terminate Renewal": {
+        "total": 10,
+        "exact": 7,
+        "fuzzy": 3,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Governing Law": {
+        "total": 24,
+        "exact": 23,
+        "fuzzy": 1,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "Termination For Convenience": {
+        "total": 11,
+        "exact": 8,
+        "fuzzy": 3,
+        "failed": 0,
+        "coverage": 1.0
+      },
+      "_overall": {
+        "total": 242,
+        "aligned": 238,
+        "coverage": 0.9834710743801653
+      }
+    }
+  }
+}

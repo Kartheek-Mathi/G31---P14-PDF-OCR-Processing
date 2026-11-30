@@ -1,0 +1,61 @@
+{
+  "rules": {
+    "extractor": "rules",
+    "graph": "rules",
+    "flagged_chunks": 190,
+    "contracts": 47,
+    "candidates": 129,
+    "accepted": 126,
+    "accepted_by_predicate": {
+      "HAS_PARTY": 74,
+      "GOVERNED_BY": 21,
+      "EFFECTIVE_ON": 21,
+      "REQUIRES_NOTICE": 10
+    },
+    "rejected_by_reason": {
+      "object type mismatch": 3
+    },
+    "invalid_outputs": 0,
+    "unsupported_relations": 0,
+    "call_errors": 0,
+    "alias_resolved_objects": 0,
+    "ambiguous_merge_candidates": 0,
+    "merges_from_fuzzy": 0,
+    "semantic_support": "pending human annotation"
+  },
+  "llm": {
+    "extractor": "llm",
+    "graph": "llm",
+    "flagged_chunks": 190,
+    "contracts": 47,
+    "candidates": 195,
+    "accepted": 125,
+    "accepted_by_predicate": {
+      "HAS_PARTY": 30,
+      "GOVERNED_BY": 45,
+      "EFFECTIVE_ON": 29,
+      "REQUIRES_NOTICE": 21
+    },
+    "rejected_by_reason": {
+      "object is not an explicit or relative date": 39,
+      "quote not in source passage": 8,
+      "object not in quote": 8,
+      "object is not a duration": 15
+    },
+    "invalid_outputs": 0,
+    "unsupported_relations": 16,
+    "call_errors": 0,
+    "alias_resolved_objects": 0,
+    "ambiguous_merge_candidates": 0,
+    "merges_from_fuzzy": 0,
+    "semantic_support": "pending human annotation",
+    "llm": {
+      "model": "qwen2.5:7b-instruct",
+      "cap": 40
+    },
+    "llm_seconds_per_call": {
+      "median": 12.51,
+      "p95": 53.78
+    }
+  }
+}

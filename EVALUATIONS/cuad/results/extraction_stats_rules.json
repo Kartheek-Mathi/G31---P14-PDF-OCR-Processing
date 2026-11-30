@@ -1,0 +1,24 @@
+{
+  "extractor": "rules",
+  "graph": "rules",
+  "flagged_chunks": 190,
+  "contracts": 47,
+  "candidates": 129,
+  "accepted": 126,
+  "accepted_by_predicate": {
+    "HAS_PARTY": 74,
+    "GOVERNED_BY": 21,
+    "EFFECTIVE_ON": 21,
+    "REQUIRES_NOTICE": 10
+  },
+  "rejected_by_reason": {
+    "object type mismatch": 3
+  },
+  "invalid_outputs": 0,
+  "unsupported_relations": 0,
+  "call_errors": 0,
+  "alias_resolved_objects": 0,
+  "ambiguous_merge_candidates": 0,
+  "merges_from_fuzzy": 0,
+  "semantic_support": "pending human annotation"
+}

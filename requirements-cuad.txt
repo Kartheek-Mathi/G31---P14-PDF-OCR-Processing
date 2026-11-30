@@ -1,0 +1,12 @@
+-r requirements.txt
+rank-bm25
+sentence-transformers
+transformers
+huggingface_hub
+rapidfuzz
+streamlit
+plotly
+networkx
+psutil
+docling>=2,<3
+neo4j>=5.26,<7
