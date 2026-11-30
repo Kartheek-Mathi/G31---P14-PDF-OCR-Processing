@@ -1,6 +1,4 @@
 #!/usr/bin/env bash
-# Reproduction deliberately refreshes synthetic fixtures, trained models and metrics.
-# It does not remove user uploads or reseed the interactive application database.
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 command -v tesseract >/dev/null || { echo 'Install Tesseract English OCR first.' >&2; exit 1; }

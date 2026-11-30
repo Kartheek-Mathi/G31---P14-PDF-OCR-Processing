@@ -17,3 +17,8 @@ SUBMISSION/report/*.blg
 node_modules/
 .DS_Store
 *.tmp
+DATA/cuad/raw/
+DATA/cuad/cache/
+DATA/cuad/scans/
+*.gguf
+.streamlit/secrets.toml

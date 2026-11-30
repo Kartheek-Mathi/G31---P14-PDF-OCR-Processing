@@ -1,0 +1,140 @@
+{
+  "seed": 573,
+  "n_cuad": 510,
+  "n_with_pdf": 508,
+  "no_pdf": 2,
+  "n_eligible": 400,
+  "eligibility_text_coverage": 0.9,
+  "relaxations": [],
+  "n_selected": 120,
+  "split_counts": {
+    "train": 72,
+    "validation": 24,
+    "test": 24
+  },
+  "target_counts": {
+    "train": 72,
+    "validation": 24,
+    "test": 24
+  },
+  "shortfalls_min3_val_test": {},
+  "family_sizes": {
+    "1": 118,
+    "2": 1
+  },
+  "n_families": 119,
+  "per_split_category": {
+    "train": {
+      "Parties": {
+        "positive_contracts": 72,
+        "spans": 323
+      },
+      "Agreement Date": {
+        "positive_contracts": 69,
+        "spans": 69
+      },
+      "Effective Date": {
+        "positive_contracts": 59,
+        "spans": 70
+      },
+      "Expiration Date": {
+        "positive_contracts": 67,
+        "spans": 73
+      },
+      "Renewal Term": {
+        "positive_contracts": 23,
+        "spans": 24
+      },
+      "Notice Period To Terminate Renewal": {
+        "positive_contracts": 13,
+        "spans": 15
+      },
+      "Governing Law": {
+        "positive_contracts": 66,
+        "spans": 67
+      },
+      "Termination For Convenience": {
+        "positive_contracts": 33,
+        "spans": 40
+      }
+    },
+    "validation": {
+      "Parties": {
+        "positive_contracts": 24,
+        "spans": 115
+      },
+      "Agreement Date": {
+        "positive_contracts": 24,
+        "spans": 24
+      },
+      "Effective Date": {
+        "positive_contracts": 22,
+        "spans": 23
+      },
+      "Expiration Date": {
+        "positive_contracts": 22,
+        "spans": 22
+      },
+      "Renewal Term": {
+        "positive_contracts": 12,
+        "spans": 13
+      },
+      "Notice Period To Terminate Renewal": {
+        "positive_contracts": 10,
+        "spans": 10
+      },
+      "Governing Law": {
+        "positive_contracts": 23,
+        "spans": 23
+      },
+      "Termination For Convenience": {
+        "positive_contracts": 9,
+        "spans": 11
+      }
+    },
+    "test": {
+      "Parties": {
+        "positive_contracts": 24,
+        "spans": 112
+      },
+      "Agreement Date": {
+        "positive_contracts": 21,
+        "spans": 22
+      },
+      "Effective Date": {
+        "positive_contracts": 21,
+        "spans": 27
+      },
+      "Expiration Date": {
+        "positive_contracts": 22,
+        "spans": 24
+      },
+      "Renewal Term": {
+        "positive_contracts": 10,
+        "spans": 12
+      },
+      "Notice Period To Terminate Renewal": {
+        "positive_contracts": 8,
+        "spans": 10
+      },
+      "Governing Law": {
+        "positive_contracts": 23,
+        "spans": 24
+      },
+      "Termination For Convenience": {
+        "positive_contracts": 10,
+        "spans": 11
+      }
+    }
+  },
+  "overall_positive_contracts": {
+    "Parties": 120,
+    "Agreement Date": 114,
+    "Effective Date": 102,
+    "Expiration Date": 111,
+    "Renewal Term": 45,
+    "Notice Period To Terminate Renewal": 31,
+    "Governing Law": 112,
+    "Termination For Convenience": 52
+  }
+}

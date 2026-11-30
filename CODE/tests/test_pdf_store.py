@@ -1,10 +1,10 @@
 import sqlite3
 import pytest
-from docweave.pdf_io import validate_pdf, extract_pages, chunks_from_pages, MAX_BYTES, render_page
-from docweave.schema import Chunk, Triple
-from docweave.store import Store
-from docweave.pipeline import Pipeline
-from docweave.extractors import RuleExtractor
+from workflow_pilot.pdf_io import validate_pdf, extract_pages, chunks_from_pages, MAX_BYTES, render_page
+from workflow_pilot.schema import Chunk, Triple
+from workflow_pilot.store import Store
+from workflow_pilot.pipeline import Pipeline
+from workflow_pilot.extractors import RuleExtractor
 
 @pytest.mark.parametrize("data",[b"",b"not a PDF",b"%PDF-invalid"])
 def test_invalid_pdf(data):
@@ -15,7 +15,7 @@ def test_native_extraction(pdf_bytes):
     did,pages=extract_pages(pdf_bytes,False)
     assert len(did)==64 and pages[0]["method"]=="native" and "Atlas40" in pages[0]["text"]
 def test_native_avoids_ocr(pdf_bytes,monkeypatch):
-    import docweave.pdf_io as module
+    import workflow_pilot.pdf_io as module
     monkeypatch.setattr(module,"ocr_images",lambda _:pytest.fail("OCR called for a native-text PDF"))
     extract_pages(pdf_bytes,True)
 def test_deterministic_chunks(pdf_bytes):

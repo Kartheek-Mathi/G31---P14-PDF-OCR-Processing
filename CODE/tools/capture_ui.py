@@ -1,4 +1,3 @@
-"""Capture genuine browser screenshots and exercise the local demo interface."""
 from pathlib import Path
 import argparse, json, shutil, time, base64
 import httpx
@@ -21,7 +20,7 @@ def main():
                 response=client.request(options.get("method","GET"),url,headers=options.get("headers",{}),content=options.get("body"))
                 return {"ok":response.is_success,"status":response.status_code,"body":response.json()}
             page.expose_function("localApiTransport",transport)
-            web=ROOT/"CODE/docweave/web"
+            web=ROOT/"CODE/workflow_pilot/web"
             html=(web/"index.html").read_text()
             html=html.replace('<link rel="stylesheet" href="/static/styles.css">','').replace('<script src="/static/app.js" defer></script>','')
             page.set_content(html)

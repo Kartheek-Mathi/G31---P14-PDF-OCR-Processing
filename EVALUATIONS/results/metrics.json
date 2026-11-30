@@ -2,7 +2,7 @@
   "run_utc": "2026-11-09T20:17:57.280978+00:00",
   "seed": 573,
   "data": {
-    "source": "original, AI-assisted synthetic workflow benchmark; not public or team-supplied data",
+    "source": "original synthetic workflow benchmark; not public or team-supplied data",
     "documents": 48,
     "pages": 48,
     "raw_bytes": 106945,

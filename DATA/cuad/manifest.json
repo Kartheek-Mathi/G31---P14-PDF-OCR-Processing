@@ -1,0 +1,2876 @@
+{
+  "seed": 573,
+  "source": "CUAD v1 (huggingface theatticusproject/cuad)",
+  "attribution": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021.",
+  "contracts": [
+    {
+      "contract_id": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT",
+      "sha256": "03ecee0bc7fe7765c7d74f31f91c43aaeed5fd9bd5791ab2ece37a6f9286098c",
+      "pages": 11,
+      "bytes": 115192,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Service/ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT",
+      "sha256": "4735c26eb0f947a1546285df5f8f465b408f5b93214aa884f7318f3ef7e91796",
+      "pages": 13,
+      "bytes": 125139,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Endorsement Agreement/ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT",
+      "sha256": "b6e4a8f20ee8db27266a36529d89d7dd4f0bf23df655f6101702b90a1a5620cd",
+      "pages": 5,
+      "bytes": 61336,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Reseller/ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT",
+      "sha256": "18fc8a33dd82875ef8f31bd70d70d4bd96572d5d9730a6ac31a71cef1200aaea",
+      "pages": 4,
+      "bytes": 98410,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "ASHWORTHINC_01_29_1999-EX-10.(D)-PROMOTION AGREEMENT AND NANTZ COMMUNICATIONS, INC.",
+      "sha256": "f8b40844e40babb87e9b61bd64c30da4f6143f0ca083e4a42606d4c031b76dba",
+      "pages": 6,
+      "bytes": 60338,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Promotion/ASHWORTHINC_01_29_1999-EX-10.(D)-PROMOTION AGREEMENT AND NANTZ COMMUNICATIONS, INC..PDF",
+      "text_coverage": 1.0,
+      "family": "ASHWORTHINC_01_29_1999-EX-10.(D)-PROMOTION AGREEMENT AND NANTZ COMMUNICATIONS, INC.",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "ASHWORTHINC_01_29_1999-EX-10.(D)-PROMOTION AGREEMENT AND NANTZ COMMUNICATIONS, INC.",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "AgapeAtpCorp_20191202_10-KA_EX-10.1_11911128_EX-10.1_Supply Agreement",
+      "sha256": "623d1896671b5e948c55988edc44cdd74d0a3e0056e54aa3a266ff4b1480bfb0",
+      "pages": 13,
+      "bytes": 178486,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Supply/AgapeAtpCorp_20191202_10-KA_EX-10.1_11911128_EX-10.1_Supply Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "AgapeAtpCorp_20191202_10-KA_EX-10.1_11911128_EX-10.1_Supply Agreement",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "AgapeAtpCorp_20191202_10-KA_EX-10.1_11911128_EX-10.1_Supply Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement",
+      "sha256": "2c5fe2d4f89cd8f305e99eefac75177858c8fd57155b4347a3b010e270e3ae8a",
+      "pages": 10,
+      "bytes": 176502,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "Antares Pharma, Inc. - Manufacturing Agreement",
+      "sha256": "9a7ac01aa35dd54b6baa6e5c08997e43bca5b4c698ea26f5a27608d3ca354666",
+      "pages": 49,
+      "bytes": 289942,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Manufacturing/Antares Pharma, Inc. - Manufacturing Agreement.PDF",
+      "text_coverage": 1.0,
+      "family": "Antares Pharma, Inc. - Manufacturing Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "Antares Pharma, Inc. - Manufacturing Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement",
+      "sha256": "2ab89366577641abbe500556af56ee3f81c02ca14f84643fdd7e059613d1ce2b",
+      "pages": 13,
+      "bytes": 215150,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Marketing/AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.",
+      "sha256": "349b3461bc79cdd2b0850cf43151efe9ae16123bc96971734468cce77c49db5a",
+      "pages": 39,
+      "bytes": 222703,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/IP/BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC..PDF",
+      "text_coverage": 1.0,
+      "family": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Expiration Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT",
+      "sha256": "7ce2c3beb03ac5ef977cb9b40a7af66b4fc17cb56fbeeb83e4aea3416f4f121d",
+      "pages": 14,
+      "bytes": 150277,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT",
+      "sha256": "2f72ae347a488c464df630f0b45142e96e4ed31fc1ba00280b8a4db79e283354",
+      "pages": 22,
+      "bytes": 185324,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Service/BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "BIOFRONTERAAG_04_29_2019-EX-4.17-SUPPLY AGREEMENT",
+      "sha256": "06253bcab778a677088b7845afca7f757ab91df1416bbb31066d44490568700a",
+      "pages": 25,
+      "bytes": 200511,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Supply/BIOFRONTERAAG_04_29_2019-EX-4.17-SUPPLY AGREEMENT.PDF",
+      "text_coverage": 0.96,
+      "family": "BIOFRONTERAAG_04_29_2019-EX-4.17-SUPPLY AGREEMENT",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "BIOFRONTERAAG_04_29_2019-EX-4.17-SUPPLY AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT",
+      "sha256": "3b2c6aab9a37628b0818beaa782e764a6123746b9325cf1170fe7cd7e9e9faba",
+      "pages": 8,
+      "bytes": 73388,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT",
+      "sha256": "11b9608b1887cf113da444e6b515789088d35160f37ac7f53be7830221a7e0fa",
+      "pages": 7,
+      "bytes": 67334,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Hosting/BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT",
+      "sha256": "8f6f507b7b33b05baff66eaeebffc08231813997e1da7e3ef55b0671ef405b26",
+      "pages": 3,
+      "bytes": 48233,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Hosting/BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "BravatekSolutionsInc_20170418_8-K_EX-10.1_10205739_EX-10.1_Reseller Agreement",
+      "sha256": "fa0947b28a7ac9a78dcb1f47c6090a2a173cb66db62d92fa05f4d017918744af",
+      "pages": 8,
+      "bytes": 156568,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Reseller/BravatekSolutionsInc_20170418_8-K_EX-10.1_10205739_EX-10.1_Reseller Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "BravatekSolutionsInc_20170418_8-K_EX-10.1_10205739_EX-10.1_Reseller Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Governing Law",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Expiration Date",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "BravatekSolutionsInc_20170418_8-K_EX-10.1_10205739_EX-10.1_Reseller Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT",
+      "sha256": "89d9d3d6f25d254b1a2ef8c82dd9627c34db76a1206311fa74523378d70835a9",
+      "pages": 4,
+      "bytes": 53292,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Hosting/CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [],
+      "title_for_questions": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "CHIPMOSTECHNOLOGIESBERMUDALTD_04_18_2016-EX-4.72-Strategic Alliance Agreement",
+      "sha256": "e2eccc20f6ccaba7f1c726fce35c43ff56f131d8b5192accbbee125391af8187",
+      "pages": 7,
+      "bytes": 101201,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Strategic Alliance/CHIPMOSTECHNOLOGIESBERMUDALTD_04_18_2016-EX-4.72-Strategic Alliance Agreement.PDF",
+      "text_coverage": 1.0,
+      "family": "CHIPMOSTECHNOLOGIESBERMUDALTD_04_18_2016-EX-4.72-Strategic Alliance Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "CHIPMOSTECHNOLOGIESBERMUDALTD_04_18_2016-EX-4.72-Strategic Alliance Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT",
+      "sha256": "9cf36eb14c2e2949855135cecdbdeb302a6050dbc5a6021e5cf1cea5e6ca5673",
+      "pages": 10,
+      "bytes": 129822,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+      "sha256": "4765b84564a06932e38726ee204da005bc9c141870ef2138a1957f7ab5891909",
+      "pages": 47,
+      "bytes": 394482,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Maintenance/CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1.pdf",
+      "text_coverage": 1.0,
+      "family": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "CcRealEstateIncomeFundadv_20181205_POS 8C_EX-99.(H)(3)_11447739_EX-99.(H)(3)_Marketing Agreement",
+      "sha256": "50f0d2742c2e4294c12a7a9f4f53498de7b97660fdc3f42c1ce902905c16854e",
+      "pages": 14,
+      "bytes": 211866,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Marketing/CcRealEstateIncomeFundadv_20181205_POS 8C_EX-99.(H)(3)_11447739_EX-99.(H)(3)_Marketing Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "CcRealEstateIncomeFundadv_20181205_POS 8C_EX-99.(H)(3)_11447739_EX-99.(H)(3)_Marketing Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "CcRealEstateIncomeFundadv_20181205_POS 8C_EX-99.(H)(3)_11447739_EX-99.(H)(3)_Marketing Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "ClickstreamCorp_20200330_1-A_EX1A-6 MAT CTRCT_12089935_EX1A-6 MAT CTRCT_Development Agreement",
+      "sha256": "63b6b1a1ad263830d68dda94249287eaa941ad85aff42cef000a57a9134f8b42",
+      "pages": 11,
+      "bytes": 159628,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Development/ClickstreamCorp_20200330_1-A_EX1A-6 MAT CTRCT_12089935_EX1A-6 MAT CTRCT_Development Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "ClickstreamCorp_20200330_1-A_EX1A-6 MAT CTRCT_12089935_EX1A-6 MAT CTRCT_Development Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "ClickstreamCorp_20200330_1-A_EX1A-6 MAT CTRCT_12089935_EX1A-6 MAT CTRCT_Development Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "CoherusBiosciencesInc_20200227_10-K_EX-10.29_12021376_EX-10.29_Development Agreement",
+      "sha256": "538dd56ae45df2c3bfa7176af8f76f0c561ca83b996bfd00db190d44d31c0d9e",
+      "pages": 48,
+      "bytes": 364388,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Development/CoherusBiosciencesInc_20200227_10-K_EX-10.29_12021376_EX-10.29_Development Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "CoherusBiosciencesInc_20200227_10-K_EX-10.29_12021376_EX-10.29_Development Agreement",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "CoherusBiosciencesInc_20200227_10-K_EX-10.29_12021376_EX-10.29_Development Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT",
+      "sha256": "243f65c391281bdd9e1e90b0b81ce6de4f26445b973de114fe72d21b4b58d258",
+      "pages": 4,
+      "bytes": 48782,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT",
+      "sha256": "e6eaaa183efc4072b32cc96b8cb49538317d10a9853cf1230bf6654122305dcb",
+      "pages": 3,
+      "bytes": 46840,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Outsourcing/DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "DYNTEKINC_07_30_1999-EX-10-ONLINE HOSTING AGREEMENT",
+      "sha256": "d1a00ac50b130a71eb834050678bb028606c20f519c506ba01a888409b81cf0d",
+      "pages": 6,
+      "bytes": 61628,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Hosting/DYNTEKINC_07_30_1999-EX-10-ONLINE HOSTING AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "DYNTEKINC_07_30_1999-EX-10-ONLINE HOSTING AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "DYNTEKINC_07_30_1999-EX-10-ONLINE HOSTING AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement",
+      "sha256": "5f15f443209546416c92da26878043bd0b3a17098ed2425d16e228c10a8bfb17",
+      "pages": 6,
+      "bytes": 126438,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+      "sha256": "d54efd8362343a72cedc73f0430bdb2568cc33d46ab7edfab8823ecc81a71bf0",
+      "pages": 44,
+      "bytes": 381686,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Promotion/DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement",
+      "sha256": "c2170f45b67f338eabfac2818fc49c4d5118795ee08aa109a13a55b1ff2d9dfa",
+      "pages": 20,
+      "bytes": 286262,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Manufacturing/ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement .PDF",
+      "text_coverage": 1.0,
+      "family": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "ELFBEAUTY,INC_07_02_2020-EX-10.1-COOPERATION AGREEMENT",
+      "sha256": "cec12c2c8da1983578cb6893b504bae576bc940f49ece0775eab29b81c7d3439",
+      "pages": 13,
+      "bytes": 183516,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Collaboration/ELFBEAUTY,INC_07_02_2020-EX-10.1-COOPERATION AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "ELFBEAUTY,INC_07_02_2020-EX-10.1-COOPERATION AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "ELFBEAUTY,INC_07_02_2020-EX-10.1-COOPERATION AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "EMERALDHEALTHTHERAPEUTICSINC_06_10_2020-EX-4.5-CONSULTING AGREEMENT - DR. GAETANO MORELLO N.D. INC.",
+      "sha256": "ae4fb4d6ebb5e0b180e81c1c895eb2b7c8a32bb9b6be2c0095b8d48370d00250",
+      "pages": 8,
+      "bytes": 158969,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/EMERALDHEALTHTHERAPEUTICSINC_06_10_2020-EX-4.5-CONSULTING AGREEMENT - DR. GAETANO MORELLO N.D. INC..PDF",
+      "text_coverage": 1.0,
+      "family": "EMERALDHEALTHTHERAPEUTICSINC_06_10_2020-EX-4.5-CONSULTING AGREEMENT - DR. GAETANO MORELLO N.D. INC.",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "EMERALDHEALTHTHERAPEUTICSINC_06_10_2020-EX-4.5-CONSULTING AGREEMENT - DR. GAETANO MORELLO N.D. INC.",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT",
+      "sha256": "3d9a7bf76d1e9cae275d69df41cf5646d34c775702edc5fb7c1831e6c34d6066",
+      "pages": 32,
+      "bytes": 207400,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Strategic Alliance/ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [],
+      "title_for_questions": "ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "ENTERPRISEPRODUCTSPARTNERSLP_07_08_1998-EX-10.3-TRANSPORTATION CONTRACT",
+      "sha256": "07ed0f3ef696f46ddb7723c6dedc72544eedd6e6605bafcbd7b383d89eb48e9e",
+      "pages": 16,
+      "bytes": 103509,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Transportation/ENTERPRISEPRODUCTSPARTNERSLP_07_08_1998-EX-10.3-TRANSPORTATION CONTRACT.PDF",
+      "text_coverage": 1.0,
+      "family": "ENTERPRISEPRODUCTSPARTNERSLP_07_08_1998-EX-10.3-TRANSPORTATION CONTRACT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [],
+      "title_for_questions": "ENTERPRISEPRODUCTSPARTNERSLP_07_08_1998-EX-10.3-TRANSPORTATION CONTRACT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT",
+      "sha256": "40843ae37bda539870e579ea6250436ff53ee0b8279ce69467519c9147e489e5",
+      "pages": 16,
+      "bytes": 163285,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Distributor/ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT.PDF",
+      "text_coverage": 0.938,
+      "family": "ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [],
+      "title_for_questions": "ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "EmmisCommunicationsCorp_20191125_8-K_EX-10.6_11906433_EX-10.6_Marketing Agreement",
+      "sha256": "0c43a046cf9ce251146dc49980e0a804f4bbe39bcd73d0caab432846678aa377",
+      "pages": 7,
+      "bytes": 140747,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Marketing/EmmisCommunicationsCorp_20191125_8-K_EX-10.6_11906433_EX-10.6_Marketing Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "EmmisCommunicationsCorp_20191125_8-K_EX-10.6_11906433_EX-10.6_Marketing Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "EmmisCommunicationsCorp_20191125_8-K_EX-10.6_11906433_EX-10.6_Marketing Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT",
+      "sha256": "019bf017e67125841939418ce585ebc6ab9c13bc132579651487d4d0bd053386",
+      "pages": 4,
+      "bytes": 86918,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT.pdf",
+      "text_coverage": 1.0,
+      "family": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_POWEROF",
+      "sha256": "fd418c4afbb03449dcf310bd5553762f043d4cac4bf670d357330025a57191e0",
+      "pages": 5,
+      "bytes": 104431,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_POWEROF.pdf",
+      "text_coverage": 1.0,
+      "family": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_POWEROF",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "FerroglobePlc_20150624_F-4A_EX-10.20_9154746_EX-10.20_Outsourcing Agreement",
+      "sha256": "9d8734bf7d20fe8e2e2503c7608e5f19f4ebf5858c65a26ef38cb84bc79eeaa3",
+      "pages": 19,
+      "bytes": 230276,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Outsourcing/FerroglobePlc_20150624_F-4A_EX-10.20_9154746_EX-10.20_Outsourcing Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "FerroglobePlc_20150624_F-4A_EX-10.20_9154746_EX-10.20_Outsourcing Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Expiration Date"
+      ],
+      "title_for_questions": "FerroglobePlc_20150624_F-4A_EX-10.20_9154746_EX-10.20_Outsourcing Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement",
+      "sha256": "7a8235aaa7ddcf8ab71fe2feb3c82570987cffa40bc3e158b3bce77079ebe4ac",
+      "pages": 11,
+      "bytes": 243094,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Sponsorship/FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "FuelcellEnergyInc_20191106_8-K_EX-10.1_11868007_EX-10.1_Development Agreement",
+      "sha256": "641f3ea87cb562b1977c4732d45e4d13bb85c0ffca4f477950e40ae0b5e18d85",
+      "pages": 33,
+      "bytes": 292361,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Development/FuelcellEnergyInc_20191106_8-K_EX-10.1_11868007_EX-10.1_Development Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "FuelcellEnergyInc_20191106_8-K_EX-10.1_11868007_EX-10.1_Development Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "FuelcellEnergyInc_20191106_8-K_EX-10.1_11868007_EX-10.1_Development Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "GIGGLESN_HUGS,INC_06_23_2016-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+      "sha256": "73284d7799dbdcafee112ad5ae53b9fe68472b60c6f3702a0f624ac217d0ff09",
+      "pages": 8,
+      "bytes": 154061,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/GIGGLESN_HUGS,INC_06_23_2016-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "GIGGLESN_HUGS,INC_06_23_2016-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "GIGGLESN_HUGS,INC_06_23_2016-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "GSVINC_05_15_1998-EX-10-SPONSORSHIP AGREEMENT",
+      "sha256": "606cd42319aead539d391dbf4ccd3365ab8325833c7a1eab2a613c1ba2e761df",
+      "pages": 10,
+      "bytes": 75017,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/GSVINC_05_15_1998-EX-10-SPONSORSHIP AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "GSVINC_05_15_1998-EX-10-SPONSORSHIP AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "GSVINC_05_15_1998-EX-10-SPONSORSHIP AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement1",
+      "sha256": "fee1c562facd69bcb9d76c614d36fc83bf9d69f8299d6a2bdb83e09789807c93",
+      "pages": 47,
+      "bytes": 327959,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement1.pdf",
+      "text_coverage": 1.0,
+      "family": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement1",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement1",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement",
+      "sha256": "f4e98d86568f818283da3ffba389eb543de84e7e71089b631bdc40c8ead896b8",
+      "pages": 17,
+      "bytes": 218517,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement",
+      "sha256": "ef064f0a27133fcb91e29e0385dd34da624f67a56235ca3cde4216a94051b139",
+      "pages": 12,
+      "bytes": 317514,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Endorsement/GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT",
+      "sha256": "046ad3f415bb03a4998ae6b77958ea90c059d3036f7d98930387c5202bc65f7e",
+      "pages": 12,
+      "bytes": 128029,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/IP/HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Expiration Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "HerImports_20161018_8-KA_EX-10.14_9765707_EX-10.14_Maintenance Agreement",
+      "sha256": "09f0aa439b6f1b49e8c46972498520d8218b117fa366a4a30ac131e0dc068c3a",
+      "pages": 6,
+      "bytes": 133480,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Maintenance/HerImports_20161018_8-KA_EX-10.14_9765707_EX-10.14_Maintenance Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "HerImports_20161018_8-KA_EX-10.14_9765707_EX-10.14_Maintenance Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "HerImports_20161018_8-KA_EX-10.14_9765707_EX-10.14_Maintenance Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "ICORECONNECTINC_10_13_2010-EX-7.1-Strategic Alliance Agreement",
+      "sha256": "3d9de6a41f8296b2231c96dde1d3c0e7af0bdad8b06688a23ab47e233a775d3f",
+      "pages": 9,
+      "bytes": 103419,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/ICORECONNECTINC_10_13_2010-EX-7.1-Strategic Alliance Agreement.PDF",
+      "text_coverage": 1.0,
+      "family": "ICORECONNECTINC_10_13_2010-EX-7.1-Strategic Alliance Agreement",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [],
+      "title_for_questions": "ICORECONNECTINC_10_13_2010-EX-7.1-Strategic Alliance Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "IDREAMSKYTECHNOLOGYLTD_07_03_2014-EX-10.39-Cooperation Agreement on Mobile Game Business",
+      "sha256": "c1336673650746e71e23482b54c47570062dad1f5b04c6f469ba9648197ffdab",
+      "pages": 29,
+      "bytes": 189924,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Collaboration/IDREAMSKYTECHNOLOGYLTD_07_03_2014-EX-10.39-Cooperation Agreement on Mobile Game Business.PDF",
+      "text_coverage": 1.0,
+      "family": "IDREAMSKYTECHNOLOGYLTD_07_03_2014-EX-10.39-Cooperation Agreement on Mobile Game Business",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Notice Period To Terminate Renewal",
+        "Governing Law",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "IDREAMSKYTECHNOLOGYLTD_07_03_2014-EX-10.39-Cooperation Agreement on Mobile Game Business",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT",
+      "sha256": "3779151ccd99f9de506db17e6869bcd03f66c5db15aa7d43a7e0c548e9b1d748",
+      "pages": 17,
+      "bytes": 146982,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Expiration Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",
+      "sha256": "b69198b1a68092ce20b6b1aa48d80f34c99caecafdd00fa121610dcae55e7f6d",
+      "pages": 11,
+      "bytes": 163456,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Supply/INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "IbioInc_20200313_8-K_EX-10.1_12052678_EX-10.1_Development Agreement",
+      "sha256": "b79d33af39e0de3f3a41c8ed8578b3aef1fbb101de2e79cb6a435dbdb51ca155",
+      "pages": 12,
+      "bytes": 202726,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Development/IbioInc_20200313_8-K_EX-10.1_12052678_EX-10.1_Development Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "IbioInc_20200313_8-K_EX-10.1_12052678_EX-10.1_Development Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "IbioInc_20200313_8-K_EX-10.1_12052678_EX-10.1_Development Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement",
+      "sha256": "70a096f54dc6627a28c12d1ff75efce19f6b54d781b7b69fd322ca811e38f0ce",
+      "pages": 18,
+      "bytes": 266980,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "IntegrityMediaInc_20010329_10-K405_EX-10.17_2373875_EX-10.17_Co-Branding Agreement",
+      "sha256": "327a022acfd7492855d0b19c898eec8a78031367b759da6691129240cf17913d",
+      "pages": 6,
+      "bytes": 62746,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/IntegrityMediaInc_20010329_10-K405_EX-10.17_2373875_EX-10.17_Co-Branding Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "IntegrityMediaInc_20010329_10-K405_EX-10.17_2373875_EX-10.17_Co-Branding Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "IntegrityMediaInc_20010329_10-K405_EX-10.17_2373875_EX-10.17_Co-Branding Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "KALLOINC_11_03_2011-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+      "sha256": "21ea1dc2281ef02e36596c84b3b8bbc9a908a0d5b51a04ab9bad03bb3cf17f60",
+      "pages": 46,
+      "bytes": 1778356,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/KALLOINC_11_03_2011-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "text_coverage": 0.957,
+      "family": "KALLOINC_11_03_2011-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Expiration Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "KALLOINC_11_03_2011-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part1",
+      "sha256": "be3353c0e7564af58fb4039cf12e83254ba0ed97c0f8ca00cfe04be17f1f4835",
+      "pages": 5,
+      "bytes": 131968,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part1.pdf",
+      "text_coverage": 1.0,
+      "family": "KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part1",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part1",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "LEGACYTECHNOLOGYHOLDINGS,INC_12_09_2005-EX-10.2-DISTRIBUTOR AGREEMENT",
+      "sha256": "fad42f2b4a3fb644ba48ebf26ecaaaff1bd136cb540d72b52af7bbdb89ca72e3",
+      "pages": 3,
+      "bytes": 49943,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Distributor/LEGACYTECHNOLOGYHOLDINGS,INC_12_09_2005-EX-10.2-DISTRIBUTOR AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "LEGACYTECHNOLOGYHOLDINGS,INC_12_09_2005-EX-10.2-DISTRIBUTOR AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "LEGACYTECHNOLOGYHOLDINGS,INC_12_09_2005-EX-10.2-DISTRIBUTOR AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "LOGANSROADHOUSEINC_03_27_1998-EX-10.17-SPONSORSHIP AGREEMENT",
+      "sha256": "bf6e35d61ad9d14f6638e7ca625dfc4905c04bac0cd3825465eece7e7532ecaa",
+      "pages": 4,
+      "bytes": 54584,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/LOGANSROADHOUSEINC_03_27_1998-EX-10.17-SPONSORSHIP AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "LOGANSROADHOUSEINC_03_27_1998-EX-10.17-SPONSORSHIP AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "LOGANSROADHOUSEINC_03_27_1998-EX-10.17-SPONSORSHIP AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "LegacyEducationAllianceInc_20141110_8-K_EX-10.9_8828866_EX-10.9_Endorsement Agreement",
+      "sha256": "efaf7a68e176f1340ff54747d4f5cf140ca21bb83a7fcda41459033d91923723",
+      "pages": 8,
+      "bytes": 138672,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Endorsement/LegacyEducationAllianceInc_20141110_8-K_EX-10.9_8828866_EX-10.9_Endorsement Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "LegacyEducationAllianceInc_20141110_8-K_EX-10.9_8828866_EX-10.9_Endorsement Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "LegacyEducationAllianceInc_20141110_8-K_EX-10.9_8828866_EX-10.9_Endorsement Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement1",
+      "sha256": "a062c0d4fdaa3213b6638704171de288dd6d885901d13c21359a86f7cb9df184",
+      "pages": 17,
+      "bytes": 224717,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement1.pdf",
+      "text_coverage": 1.0,
+      "family": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement1",
+      "split": "train",
+      "categories_present": [
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Agreement Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement1",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "LifewayFoodsInc_20160316_10-K_EX-10.24_9489766_EX-10.24_Endorsement Agreement",
+      "sha256": "ae54c931d9e443d75557f2458b0db354026be9ed7a8a5ec8736d010af39a95d6",
+      "pages": 4,
+      "bytes": 159120,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Endorsement/LifewayFoodsInc_20160316_10-K_EX-10.24_9489766_EX-10.24_Endorsement Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "LifewayFoodsInc_20160316_10-K_EX-10.24_9489766_EX-10.24_Endorsement Agreement",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Expiration Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "LifewayFoodsInc_20160316_10-K_EX-10.24_9489766_EX-10.24_Endorsement Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "LinkPlusCorp_20050802_8-K_EX-10_3240252_EX-10_Affiliate Agreement",
+      "sha256": "d3d4d0b6fae30ae4bc84d85ec30b745433e43f00d2aaab1487839a56eea2069c",
+      "pages": 7,
+      "bytes": 88121,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/LinkPlusCorp_20050802_8-K_EX-10_3240252_EX-10_Affiliate Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "LinkPlusCorp_20050802_8-K_EX-10_3240252_EX-10_Affiliate Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "LinkPlusCorp_20050802_8-K_EX-10_3240252_EX-10_Affiliate Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "LiquidmetalTechnologiesInc_20200205_8-K_EX-10.1_11968198_EX-10.1_Development Agreement",
+      "sha256": "ecb8f17564e21a8ba541fc251bbc707dcbbfb86c3abedf7920377dd00c068c53",
+      "pages": 27,
+      "bytes": 225059,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Development/LiquidmetalTechnologiesInc_20200205_8-K_EX-10.1_11968198_EX-10.1_Development Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "LiquidmetalTechnologiesInc_20200205_8-K_EX-10.1_11968198_EX-10.1_Development Agreement",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [],
+      "title_for_questions": "LiquidmetalTechnologiesInc_20200205_8-K_EX-10.1_11968198_EX-10.1_Development Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "Loop Industries, Inc. - Marketing Agreement",
+      "sha256": "b7feeec5eaba37206b343de07f3dd1343a9074aa1eeb14a4d49fcc79270bf65c",
+      "pages": 17,
+      "bytes": 165415,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Marketing/Loop Industries, Inc. - Marketing Agreement.PDF",
+      "text_coverage": 1.0,
+      "family": "Loop Industries, Inc. - Marketing Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "Loop Industries, Inc. - Marketing Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "MANAKOASERVICESCORP_11_21_2007-EX-7.5-STRATEGIC ALLIANCE AGREEMENT",
+      "sha256": "2ef8427550019e9ce3da35ae9f75af6e9cd16de7cc69745ec5774802c81f5b20",
+      "pages": 5,
+      "bytes": 94305,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/MANAKOASERVICESCORP_11_21_2007-EX-7.5-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "MANAKOASERVICESCORP_11_21_2007-EX-7.5-STRATEGIC ALLIANCE AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Governing Law"
+      ],
+      "title_for_questions": "MANAKOASERVICESCORP_11_21_2007-EX-7.5-STRATEGIC ALLIANCE AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT",
+      "sha256": "6925a3df25c4c52937a7d0a9babd0f4963091d49935b99f0c41d56c8852dfa5f",
+      "pages": 22,
+      "bytes": 185485,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Supply/MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Expiration Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "MOELIS_CO_03_24_2014-EX-10.19-STRATEGIC ALLIANCE AGREEMENT",
+      "sha256": "279ec1e48942a693f0db4d2503f173609bc6842a7f9de4d584fe4a83d8f57f14",
+      "pages": 45,
+      "bytes": 313926,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Strategic Alliance/MOELIS_CO_03_24_2014-EX-10.19-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "text_coverage": 0.978,
+      "family": "MOELIS_CO_03_24_2014-EX-10.19-STRATEGIC ALLIANCE AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [],
+      "title_for_questions": "MOELIS_CO_03_24_2014-EX-10.19-STRATEGIC ALLIANCE AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "MOSSIMOINC_04_14_2000-EX-10.14-ENDORSEMENT AGREEMENT",
+      "sha256": "c29afea08dc39b93715176487269caeb3aace3633c384813659b86aba1712a55",
+      "pages": 5,
+      "bytes": 59693,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Endorsement Agreement/MOSSIMOINC_04_14_2000-EX-10.14-ENDORSEMENT AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "MOSSIMOINC_04_14_2000-EX-10.14-ENDORSEMENT AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "MOSSIMOINC_04_14_2000-EX-10.14-ENDORSEMENT AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT",
+      "sha256": "7fa6d1466b4c82afb06e35b204a2825ccc4010129f77fa11682409137b89976a",
+      "pages": 26,
+      "bytes": 1452180,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Transportation/MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT.PDF",
+      "text_coverage": 0.962,
+      "family": "MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [],
+      "title_for_questions": "MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT",
+      "sha256": "b33a2c2de56069ee326fc9df4e0dc48dcc1640c2488c2816c4d73e828dd17cbe",
+      "pages": 45,
+      "bytes": 240569,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Franchise/MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [],
+      "title_for_questions": "MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum",
+      "sha256": "400507f8a717ee846d4e0259d9a58c716181e8e8c536af9b9e8c78a1bcfcafd4",
+      "pages": 8,
+      "bytes": 72191,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Reseller/MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum.PDF",
+      "text_coverage": 1.0,
+      "family": "MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement",
+      "sha256": "54d518c42bf3deac8e9b27b0cb94a975dced177b31dec6321b1db0c8cff25385",
+      "pages": 7,
+      "bytes": 176972,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "NeoformaInc_19991202_S-1A_EX-10.26_5224521_EX-10.26_Co-Branding Agreement",
+      "sha256": "72f393359cb96a1a7d5048b026cb4e17aa5e65a47454f407f3652a50d4538383",
+      "pages": 17,
+      "bytes": 176956,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/NeoformaInc_19991202_S-1A_EX-10.26_5224521_EX-10.26_Co-Branding Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "NeoformaInc_19991202_S-1A_EX-10.26_5224521_EX-10.26_Co-Branding Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "NeoformaInc_19991202_S-1A_EX-10.26_5224521_EX-10.26_Co-Branding Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "NlsPharmaceuticsLtd_20200228_F-1_EX-10.14_12029046_EX-10.14_Development Agreement",
+      "sha256": "d593a24d716cac4d5ad85adc15e7975909afaca9c0d833334402886d09cdaebf",
+      "pages": 28,
+      "bytes": 247377,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Development/NlsPharmaceuticsLtd_20200228_F-1_EX-10.14_12029046_EX-10.14_Development Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "NlsPharmaceuticsLtd_20200228_F-1_EX-10.14_12029046_EX-10.14_Development Agreement",
+      "split": "train",
+      "categories_present": [
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Agreement Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "NlsPharmaceuticsLtd_20200228_F-1_EX-10.14_12029046_EX-10.14_Development Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "NmfSlfIInc_20200115_10-12GA_EX-10.5_11946987_EX-10.5_Trademark License Agreement",
+      "sha256": "977bfcbd1d0753121cbb7c09284f0542c55a413155c1a743d5e867a4828b1e88",
+      "pages": 6,
+      "bytes": 142678,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/NmfSlfIInc_20200115_10-12GA_EX-10.5_11946987_EX-10.5_Trademark License Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "NmfSlfIInc_20200115_10-12GA_EX-10.5_11946987_EX-10.5_Trademark License Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "NmfSlfIInc_20200115_10-12GA_EX-10.5_11946987_EX-10.5_Trademark License Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement",
+      "sha256": "a3b5c06107ba5bf2899186e2102ba5e19924602d1898da864712539eb3331528",
+      "pages": 8,
+      "bytes": 154631,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Service/OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement.PDF",
+      "text_coverage": 1.0,
+      "family": "OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT",
+      "sha256": "74ca0a03696eb48b23752771badc1067068826a011fab1a8605e846e8b8bd62e",
+      "pages": 12,
+      "bytes": 90813,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Outsourcing/OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "OTISWORLDWIDECORP_04_03_2020-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT by and among UNITED TECHNOLOGIES CORPORATION, OTIS WORLDWIDE CORPORATION and CARRIER ~1",
+      "sha256": "63dacf425a934ff9fd0299574b89963eb2f9f9a4176ae1f96ccc79ca05903aed",
+      "pages": 23,
+      "bytes": 178707,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/IP/OTISWORLDWIDECORP_04_03_2020-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT by and among UNITED TECHNOLOGIES CORPORATION, OTIS WORLDWIDE CORPORATION and CARRIER ~1.PDF",
+      "text_coverage": 1.0,
+      "family": "OTISWORLDWIDECORP_04_03_2020-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT by and among UNITED TECHNOLOGIES CORPORATION, OTIS WORLDWIDE CORPORATION and CARRIER ~1",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "OTISWORLDWIDECORP_04_03_2020-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT by and among UNITED TECHNOLOGIES CORPORATION, OTIS WORLDWIDE CORPORATION and CARRIER ~1",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "PAXMEDICA,INC_07_02_2020-EX-10.12-Master Service Agreement",
+      "sha256": "516be27966758251b1b6850cfb0bae2f22b3974185f96c047bd8a8e1070c7ad1",
+      "pages": 7,
+      "bytes": 140385,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/PAXMEDICA,INC_07_02_2020-EX-10.12-Master Service Agreement.PDF",
+      "text_coverage": 1.0,
+      "family": "PAXMEDICA,INC_07_02_2020-EX-10.12-Master Service Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "PAXMEDICA,INC_07_02_2020-EX-10.12-Master Service Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT",
+      "sha256": "3d2b41b47c1a949c12b0d20be4d28aed0eddc0f9b0c118bb882c457b9ed2d32d",
+      "pages": 46,
+      "bytes": 249262,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [],
+      "title_for_questions": "PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement",
+      "sha256": "d6aba43776b90b56b87ac7b2f5f30a943263688e282d3848f1463681b6d97240",
+      "pages": 6,
+      "bytes": 147152,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "ParatekPharmaceuticalsInc_20170505_10-KA_EX-10.29_10323872_EX-10.29_Outsourcing Agreement",
+      "sha256": "efdc607a19a80f5dd4d5a385baf876a08c5e51fdbaa08bc8332f16c422d4ae7e",
+      "pages": 49,
+      "bytes": 322773,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Outsourcing/ParatekPharmaceuticalsInc_20170505_10-KA_EX-10.29_10323872_EX-10.29_Outsourcing Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "ParatekPharmaceuticalsInc_20170505_10-KA_EX-10.29_10323872_EX-10.29_Outsourcing Agreement",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [],
+      "title_for_questions": "ParatekPharmaceuticalsInc_20170505_10-KA_EX-10.29_10323872_EX-10.29_Outsourcing Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2",
+      "sha256": "1338a48b6fb2c762619462dc43c7d4435e85359d7fe46aae238dfe8f077243be",
+      "pages": 15,
+      "bytes": 182538,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Development/PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2.pdf",
+      "text_coverage": 1.0,
+      "family": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "PhoenixNewMediaLtd_20110421_F-1_EX-10.17_6958322_EX-10.17_Content License Agreement",
+      "sha256": "c522442608e1e5cef9c2707c3d156e40ce8dc95cd00265801474fbc048eb461b",
+      "pages": 14,
+      "bytes": 78083,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/PhoenixNewMediaLtd_20110421_F-1_EX-10.17_6958322_EX-10.17_Content License Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "PhoenixNewMediaLtd_20110421_F-1_EX-10.17_6958322_EX-10.17_Content License Agreement",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "PhoenixNewMediaLtd_20110421_F-1_EX-10.17_6958322_EX-10.17_Content License Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "PrudentialBancorpInc_20170606_8-K_EX-10.4_10474434_EX-10.4_Endorsement Agreement",
+      "sha256": "215512ab5d37c17e51cd64fe4dc9a8bdd0d9db9b842ec51fc0e9697b1afbfc79",
+      "pages": 5,
+      "bytes": 147677,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Endorsement/PrudentialBancorpInc_20170606_8-K_EX-10.4_10474434_EX-10.4_Endorsement Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "PrudentialBancorpInc_20170606_8-K_EX-10.4_10474434_EX-10.4_Endorsement Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Expiration Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "PrudentialBancorpInc_20170606_8-K_EX-10.4_10474434_EX-10.4_Endorsement Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "RISEEDUCATIONCAYMANLTD_04_17_2020-EX-4.23-SERVICE AGREEMENT",
+      "sha256": "07e7051d85e64d75574d78a9d170de8849314f73a873945f04012437b12323d0",
+      "pages": 9,
+      "bytes": 134418,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Service/RISEEDUCATIONCAYMANLTD_04_17_2020-EX-4.23-SERVICE AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "RISEEDUCATIONCAYMANLTD_04_17_2020-EX-4.23-SERVICE AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Notice Period To Terminate Renewal",
+        "Governing Law",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "RISEEDUCATIONCAYMANLTD_04_17_2020-EX-4.23-SERVICE AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement",
+      "sha256": "dc26906de897464aacabde5c10965acfc7a78c7e5aaae6f058687fa5a725e8c2",
+      "pages": 16,
+      "bytes": 180502,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/IP/RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_EX-10.18_Supply Agreement",
+      "sha256": "085f382aa806423ae3aa53a841bacc0cf4648add7a2e03b3e63785ab48f571d9",
+      "pages": 16,
+      "bytes": 233403,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Supply/ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_EX-10.18_Supply Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_EX-10.18_Supply Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_EX-10.18_Supply Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement",
+      "sha256": "d238b2639eb25207d179381eee57a0b04af6e42fd416acc22d20aebebb462239",
+      "pages": 3,
+      "bytes": 103990,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Franchise/RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Governing Law",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "SCOUTCAMINC_05_12_2020-EX-10.22-SERVICES AGREEMENT",
+      "sha256": "bcb7399a73880b9148638872e7945820dae7a9fe640498fb082bcb59f4d6241c",
+      "pages": 3,
+      "bytes": 101359,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Service/SCOUTCAMINC_05_12_2020-EX-10.22-SERVICES AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "SCOUTCAMINC_05_12_2020-EX-10.22-SERVICES AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "SCOUTCAMINC_05_12_2020-EX-10.22-SERVICES AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement",
+      "sha256": "ccc177274c77f9ab1c19b8f83bf1faa5e337267f797af5880bfcf40a290fb9f9",
+      "pages": 5,
+      "bytes": 85361,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Strategic Alliance/SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement.PDF",
+      "text_coverage": 1.0,
+      "family": "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Effective Date"
+      ],
+      "title_for_questions": "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules",
+      "sha256": "f28f6a6871f5df6db523cc87fbc6a53b44e1b2a67a36ff39c421c910369fd373",
+      "pages": 9,
+      "bytes": 67003,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Maintenance/SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules.PDF",
+      "text_coverage": 1.0,
+      "family": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules",
+      "split": "test",
+      "categories_present": [
+        "Effective Date",
+        "Expiration Date",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Agreement Date",
+        "Governing Law",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT",
+      "sha256": "b571c9d7bbf56fad6ffae903bee1b058d2c6dfb587a26ca83bc6e0e6f3c3fe04",
+      "pages": 3,
+      "bytes": 109026,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Service/SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Governing Law",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT",
+      "sha256": "4be49e32de7d92bf920ccc43e0856f461d1cc6aefb32a0f80f69b3c62757053b",
+      "pages": 7,
+      "bytes": 62699,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Maintenance/SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "SPHERE3DCORP_06_24_2020-EX-10.12-CONSULTING AGREEMENT",
+      "sha256": "09e74a8f5e3e9a23f50b94a1844b2baebd3c381119dd0e849d2b1ca6c389002d",
+      "pages": 4,
+      "bytes": 94914,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/SPHERE3DCORP_06_24_2020-EX-10.12-CONSULTING AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "SPHERE3DCORP_06_24_2020-EX-10.12-CONSULTING AGREEMENT",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "SPHERE3DCORP_06_24_2020-EX-10.12-CONSULTING AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT",
+      "sha256": "8f28bcb90a08795d0fd47caaea74209dd9d03e70b06da914505632fb4119b735",
+      "pages": 10,
+      "bytes": 137834,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Collaboration/STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2",
+      "sha256": "b040c847f6342154672db563f190702f7675ae6be552b9263f1bef332f9261a4",
+      "pages": 3,
+      "bytes": 186046,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Distributor/ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2.pdf",
+      "text_coverage": 1.0,
+      "family": "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2",
+      "split": "test",
+      "categories_present": [
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Agreement Date",
+        "Effective Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "SightLife Surgical, Inc. - STRATEGIC SALES _ MARKETING AGREEMENT",
+      "sha256": "51b7a2b45dc9603011f56bedc0e1cd5d97972a58bf6d1f977ab1df6a27c96e42",
+      "pages": 12,
+      "bytes": 160280,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Marketing/SightLife Surgical, Inc. - STRATEGIC SALES _ MARKETING AGREEMENT.PDF",
+      "text_coverage": 0.917,
+      "family": "SightLife Surgical, Inc. - STRATEGIC SALES _ MARKETING AGREEMENT",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "SightLife Surgical, Inc. - STRATEGIC SALES _ MARKETING AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "SmartRxSystemsInc_20180914_1-A_EX1A-6 MAT CTRCT_11351705_EX1A-6 MAT CTRCT_Distributor Agreement",
+      "sha256": "2d8c9a3fe7f8b4c864ed88ddd3e7d642e9f0ae356d31c8d8e3059d306362fe40",
+      "pages": 18,
+      "bytes": 198323,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Distributor/SmartRxSystemsInc_20180914_1-A_EX1A-6 MAT CTRCT_11351705_EX1A-6 MAT CTRCT_Distributor Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "SmartRxSystemsInc_20180914_1-A_EX1A-6 MAT CTRCT_11351705_EX1A-6 MAT CTRCT_Distributor Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "SmartRxSystemsInc_20180914_1-A_EX1A-6 MAT CTRCT_11351705_EX1A-6 MAT CTRCT_Distributor Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement",
+      "sha256": "a424f4fcda1f1123a7e8948f8ca00f5ce854455acf10fc12986adf8ab675c041",
+      "pages": 8,
+      "bytes": 88345,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement",
+      "split": "test",
+      "categories_present": [
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Agreement Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "StaarSurgicalCompany_20180801_10-Q_EX-10.37_11289449_EX-10.37_Distributor Agreement",
+      "sha256": "12750d64058315ed46eece50e6b864b9cdc285278392e7bbae3fd549adf9f2af",
+      "pages": 18,
+      "bytes": 191632,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Distributor/StaarSurgicalCompany_20180801_10-Q_EX-10.37_11289449_EX-10.37_Distributor Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "StaarSurgicalCompany_20180801_10-Q_EX-10.37_11289449_EX-10.37_Distributor Agreement",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "StaarSurgicalCompany_20180801_10-Q_EX-10.37_11289449_EX-10.37_Distributor Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement",
+      "sha256": "dba376bec8ed2e068df7609343b413005e2c0facb23ac2d3ed993d23c784ad9c",
+      "pages": 19,
+      "bytes": 213838,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT",
+      "sha256": "289fc6aa7dba71ef5ba25ae5a7ee077df22239e153d29dbe5ec12a2b1e708b4e",
+      "pages": 11,
+      "bytes": 164711,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Service/TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "TRANSMONTAIGNEPARTNERSLLC_03_13_2020-EX-10.9-SERVICES AGREEMENT",
+      "sha256": "23b8364f24d6eeb07378af8a1c0c61cb7f076b0b9d98bfe941f4b164bf1f6240",
+      "pages": 4,
+      "bytes": 111850,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Service/TRANSMONTAIGNEPARTNERSLLC_03_13_2020-EX-10.9-SERVICES AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "TRANSMONTAIGNEPARTNERSLLC_03_13_2020-EX-10.9-SERVICES AGREEMENT",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "TRANSMONTAIGNEPARTNERSLLC_03_13_2020-EX-10.9-SERVICES AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "TRIZETTOGROUPINC_08_18_1999-EX-10.17-TECHNICAL INFRASTRUCTURE MAINTENANCE AGREEMENT",
+      "sha256": "76cc43134c40223fae4db7030255e29d70c8d186a97defb30a65d65efbac2a5b",
+      "pages": 4,
+      "bytes": 53869,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Maintenance/TRIZETTOGROUPINC_08_18_1999-EX-10.17-TECHNICAL INFRASTRUCTURE MAINTENANCE AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "TRIZETTOGROUPINC_08_18_1999-EX-10.17-TECHNICAL INFRASTRUCTURE MAINTENANCE AGREEMENT",
+      "split": "test",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "TRIZETTOGROUPINC_08_18_1999-EX-10.17-TECHNICAL INFRASTRUCTURE MAINTENANCE AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT",
+      "sha256": "0195d2da7edf77e64a3e5644162bc6fabcdcfacacffb044d0a9299124779240f",
+      "pages": 9,
+      "bytes": 103771,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Collaboration/TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT",
+      "sha256": "1967e1f1258c254f4dbb340bcc25e64c5f78c6ed907da3681497e7775f145aa7",
+      "pages": 7,
+      "bytes": 83089,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Supply/ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement",
+      "sha256": "aa8c8ef413e2d702b75f395defe090d8320b087393904e8ab53c721d7d4751c3",
+      "pages": 3,
+      "bytes": 80849,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Parties",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Governing Law"
+      ],
+      "title_for_questions": "UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2",
+      "sha256": "92c7824033caca7990e5a2a047f1c7fa3fb5197ac23050c54f30ab8e9d8d5f62",
+      "pages": 6,
+      "bytes": 107292,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2.pdf",
+      "text_coverage": 1.0,
+      "family": "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "VAPOTHERM, INC. - Manufacturing and Supply Agreement",
+      "sha256": "1987a265e93224ea3b7b6e1baaddea13978bd830fc2677b0c44e5ee3316f06f8",
+      "pages": 33,
+      "bytes": 201921,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Manufacturing/VAPOTHERM, INC. - Manufacturing and Supply Agreement.PDF",
+      "text_coverage": 1.0,
+      "family": "VAPOTHERM, INC. - Manufacturing and Supply Agreement",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Effective Date",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "VAPOTHERM, INC. - Manufacturing and Supply Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+      "sha256": "186972a4079c4ee922892bea28c8eea82230d1679c743a688e16667adbd1649d",
+      "pages": 8,
+      "bytes": 100726,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Maintenance/VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "VIOLINMEMORYINC_12_12_2012-EX-10.14-SPONSORSHIP AGREEMENT",
+      "sha256": "ff93e4d14e7bbee8261621e0780584ce008500946e8a3a4a6ba2e26bb0302416",
+      "pages": 22,
+      "bytes": 322768,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Sponsorship/VIOLINMEMORYINC_12_12_2012-EX-10.14-SPONSORSHIP AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "VIOLINMEMORYINC_12_12_2012-EX-10.14-SPONSORSHIP AGREEMENT",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "VIOLINMEMORYINC_12_12_2012-EX-10.14-SPONSORSHIP AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT",
+      "sha256": "cb6fc82aad968eb4fa09205a2401fb2c50aa3af76135c6bf6f1cae8dcf3837b3",
+      "pages": 40,
+      "bytes": 2881262,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Promotion/WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Agreement Date",
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT",
+      "sha256": "21b30234adae4869435b9bcb119a58849251fc4164e365d88fe6f7e59606b2e6",
+      "pages": 7,
+      "bytes": 67026,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Endorsement/WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Notice Period To Terminate Renewal",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "WaterNowInc_20191120_10-Q_EX-10.12_11900227_EX-10.12_Distributor Agreement",
+      "sha256": "0349e39572970797cbd841453b8c9e7963f8c902c87f192b5a81f038b8fca015",
+      "pages": 17,
+      "bytes": 240529,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Distributor/WaterNowInc_20191120_10-Q_EX-10.12_11900227_EX-10.12_Distributor Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "WaterNowInc_20191120_10-Q_EX-10.12_11900227_EX-10.12_Distributor Agreement",
+      "split": "validation",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "WaterNowInc_20191120_10-Q_EX-10.12_11900227_EX-10.12_Distributor Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement",
+      "sha256": "908c45eb34ff6c9e3c848bee3b7f82e2921931f508091a7afadf54bbffb0161d",
+      "pages": 8,
+      "bytes": 106641,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement.PDF",
+      "text_coverage": 1.0,
+      "family": "XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Parties"
+      ],
+      "categories_absent": [
+        "Renewal Term",
+        "Notice Period To Terminate Renewal",
+        "Governing Law",
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement",
+      "sha256": "18bf6bf904264248fc9b98e2ff1ed8fd2bd49133796be6c4584374b294b6a8ed",
+      "pages": 7,
+      "bytes": 74269,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Parties",
+        "Renewal Term",
+        "Termination For Convenience"
+      ],
+      "categories_absent": [
+        "Notice Period To Terminate Renewal"
+      ],
+      "title_for_questions": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "XpresspaGroupInc_20190401_10-K_EX-10.28_11599457_EX-10.28_Marketing Agreement",
+      "sha256": "f58e78e987e71bdb8c3756fa5d0980b04a667bb47ba016c4e5c435e3cd88745d",
+      "pages": 23,
+      "bytes": 216432,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_I/Marketing/XpresspaGroupInc_20190401_10-K_EX-10.28_11599457_EX-10.28_Marketing Agreement.pdf",
+      "text_coverage": 1.0,
+      "family": "XpresspaGroupInc_20190401_10-K_EX-10.28_11599457_EX-10.28_Marketing Agreement",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "XpresspaGroupInc_20190401_10-K_EX-10.28_11599457_EX-10.28_Marketing Agreement",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    },
+    {
+      "contract_id": "Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",
+      "sha256": "2fdffa40c17dae3401225e0890df9e56b0f412e47f896ad30d3dfbe3c988230d",
+      "pages": 9,
+      "bytes": 162932,
+      "pdf": "CUAD_v1/full_contract_pdf/Part_III/Marketing/Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT.PDF",
+      "text_coverage": 1.0,
+      "family": "Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",
+      "split": "train",
+      "categories_present": [
+        "Agreement Date",
+        "Effective Date",
+        "Expiration Date",
+        "Governing Law",
+        "Notice Period To Terminate Renewal",
+        "Parties",
+        "Renewal Term"
+      ],
+      "categories_absent": [
+        "Termination For Convenience"
+      ],
+      "title_for_questions": "Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",
+      "license": "CUAD v1, The Atticus Project, CC BY 4.0 (https://www.atticusprojectai.org/cuad); Hendrycks et al., 'CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review', 2021."
+    }
+  ]
+}

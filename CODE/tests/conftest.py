@@ -4,7 +4,7 @@ import pytest
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from reportlab.pdfgen import canvas
 from fastapi.testclient import TestClient
-from docweave.server import create_app
+from workflow_pilot.server import create_app
 
 @pytest.fixture
 def pdf_bytes():

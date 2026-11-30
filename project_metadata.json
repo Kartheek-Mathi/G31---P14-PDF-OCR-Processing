@@ -1,0 +1,32 @@
+{
+  "project_title": "PDF/OCR Processing for Workflow Digitalization: source-linked question answering over commercial contracts",
+  "course": "CSE 573 Semantic Web Mining",
+  "project_number": 14,
+  "group_number": 31,
+  "term": "Fall 2026",
+  "repository_url": "https://github.com/Kartheek-Mathi/G31---P14-PDF-OCR-Processing",
+  "demo_date": "2026-12-02",
+  "report_due": "2026-12-09",
+  "members": [
+    {
+      "name": "Jatin Kumar Reddimalla",
+      "contribution": "Planned ownership (proposal Table II): corpus/split manifests, PDF/OCR adapters, common data schema; TF-IDF classifier and parsing benchmark; reviews Kartheek Mathi's work.",
+      "evidence": ""
+    },
+    {
+      "name": "Kartheek Mathi",
+      "contribution": "Planned ownership (proposal Table II): graph schema, rule/LLM triplets, entity resolution, Neo4j ingestion; extraction comparison and frozen-embedding classifier; reviews Sai Sreekar Kallem's work.",
+      "evidence": ""
+    },
+    {
+      "name": "Sai Sreekar Kallem",
+      "contribution": "Planned ownership (proposal Table II): BM25/dense/hybrid retrieval, graph expansion, source-linked interface; retrieval and answer evaluation; reviews Jatin Kumar Reddimalla's work.",
+      "evidence": ""
+    }
+  ],
+  "team_roster_verified": false,
+  "contributions_verified": false,
+  "course_ai_policy_reviewed": false,
+  "repository_access_verified": false,
+  "notes": "Contribution fields state the proposal's planned ownership. Each member fills 'evidence' (files, commits, logs, reviewed sections) and the team sets the four attestation flags only after verifying them."
+}

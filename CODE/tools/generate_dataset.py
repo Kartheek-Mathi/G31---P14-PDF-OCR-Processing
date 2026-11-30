@@ -1,4 +1,3 @@
-"""Generate original fictional workflow PDFs and deterministic independent gold records."""
 from __future__ import annotations
 import argparse
 from pathlib import Path
@@ -11,7 +10,7 @@ from reportlab.lib.utils import ImageReader
 from PIL import Image, ImageFilter
 import io
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from docweave.pdf_io import render_page
+from workflow_pilot.pdf_io import render_page
 
 ROOT = Path(__file__).resolve().parents[2]
 TEMPLATES = {
@@ -44,7 +43,6 @@ def main():
                    "RETENTION": (archive, f"{30 + number} days"), "ALERTS": (s, f"Signal{number:02d} Team")}
         records = []
         for j, (label, (subject, obj)) in enumerate(targets.items()):
-            # Variant 4 is reserved for a separately reported paraphrase stress slice.
             variant = (number + j) % 4
             text = TEMPLATES[label][variant].format(s=subject, o=obj)
             records.append({"text": text, "label": label, "subject": subject, "object": obj,
@@ -57,7 +55,7 @@ def main():
         name = f"workflow-{number:02d}.pdf"; path = root / "DATA/raw" / name
         title = f"Workflow record {number:02d}"
         c = canvas.Canvas(str(path), pagesize=(612, 792), invariant=1, pageCompression=1)
-        c.setTitle(title); c.setAuthor("DocWeave synthetic benchmark generator")
+        c.setTitle(title); c.setAuthor("Workflow Pilot synthetic benchmark generator")
         c.setFillColor(HexColor("#132B3E")); c.rect(0, 690, 612, 102, fill=1, stroke=0)
         c.setFillColor(HexColor("#FFFFFF")); c.setFont("Helvetica-Bold", 24); c.drawString(44, 742, title)
         c.setFont("Helvetica", 10); c.drawString(44, 718, "Fictional workflow specification | WorkflowBench-S v1")
@@ -99,7 +97,6 @@ def main():
     write_jsonl(root / "DATA/annotations/relations.jsonl", examples)
     write_jsonl(root / "DATA/annotations/queries.jsonl", queries)
     write_jsonl(root / "DATA/annotations/paraphrase_stress.jsonl", stress)
-    # Four image-only PDFs for OCR smoke testing, derived only from held-out documents.
     scan_manifest = []
     for index, doc in enumerate(docs[-4:]):
         source = root / "DATA/raw" / doc["file"]

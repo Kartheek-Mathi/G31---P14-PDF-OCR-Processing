@@ -1,0 +1,298 @@
+{
+  "split": "test",
+  "evaluated_utc": "2026-11-29T11:04:08Z",
+  "n_questions": 60,
+  "graph": "llm",
+  "graph_backend": "neo4j",
+  "expansion_config": {
+    "max_hops": 1,
+    "max_added_passages": 5,
+    "seed_count": 5
+  },
+  "systems": {
+    "bm25": {
+      "overall": {
+        "n": 48,
+        "recall@5": 0.6180555555555555,
+        "complete@5": 0.5208333333333334,
+        "recall@10": 0.7777777777777777,
+        "complete@10": 0.6875
+      },
+      "single": {
+        "n": 24,
+        "recall@5": 0.5833333333333334,
+        "complete@5": 0.5833333333333334,
+        "recall@10": 0.75,
+        "complete@10": 0.75
+      },
+      "multi": {
+        "n": 24,
+        "recall@5": 0.6527777777777777,
+        "complete@5": 0.4583333333333333,
+        "recall@10": 0.8055555555555555,
+        "complete@10": 0.625
+      },
+      "latency_seconds": {
+        "median": 0.002835150000464637,
+        "p95": 0.010909824999544071
+      },
+      "contract_filter_failures": 0
+    },
+    "dense": {
+      "overall": {
+        "n": 48,
+        "recall@5": 0.6736111111111112,
+        "complete@5": 0.5208333333333334,
+        "recall@10": 0.7465277777777778,
+        "complete@10": 0.6458333333333334
+      },
+      "single": {
+        "n": 24,
+        "recall@5": 0.7083333333333334,
+        "complete@5": 0.7083333333333334,
+        "recall@10": 0.7083333333333334,
+        "complete@10": 0.7083333333333334
+      },
+      "multi": {
+        "n": 24,
+        "recall@5": 0.6388888888888888,
+        "complete@5": 0.3333333333333333,
+        "recall@10": 0.7847222222222222,
+        "complete@10": 0.5833333333333334
+      },
+      "latency_seconds": {
+        "median": 0.00848444999428466,
+        "p95": 0.009968895000929477
+      },
+      "contract_filter_failures": 0
+    },
+    "hybrid": {
+      "overall": {
+        "n": 48,
+        "recall@5": 0.7222222222222223,
+        "complete@5": 0.5833333333333334,
+        "recall@10": 0.8298611111111112,
+        "complete@10": 0.7708333333333334
+      },
+      "single": {
+        "n": 24,
+        "recall@5": 0.75,
+        "complete@5": 0.75,
+        "recall@10": 0.7916666666666666,
+        "complete@10": 0.7916666666666666
+      },
+      "multi": {
+        "n": 24,
+        "recall@5": 0.6944444444444443,
+        "complete@5": 0.4166666666666667,
+        "recall@10": 0.8680555555555555,
+        "complete@10": 0.75
+      },
+      "latency_seconds": {
+        "median": 0.008299849992909003,
+        "p95": 0.009937249999347841
+      },
+      "contract_filter_failures": 0
+    },
+    "hybrid_graph": {
+      "overall": {
+        "n": 48,
+        "recall@5": 0.7222222222222223,
+        "complete@5": 0.5833333333333334,
+        "recall@10": 0.8298611111111112,
+        "complete@10": 0.7708333333333334
+      },
+      "single": {
+        "n": 24,
+        "recall@5": 0.75,
+        "complete@5": 0.75,
+        "recall@10": 0.7916666666666666,
+        "complete@10": 0.7916666666666666
+      },
+      "multi": {
+        "n": 24,
+        "recall@5": 0.6944444444444443,
+        "complete@5": 0.4166666666666667,
+        "recall@10": 0.8680555555555555,
+        "complete@10": 0.75
+      },
+      "latency_seconds": {
+        "median": 0.009306799991463777,
+        "p95": 0.02139780500292545
+      },
+      "contract_filter_failures": 0
+    }
+  },
+  "validation_systems": {
+    "bm25": {
+      "overall": {
+        "n": 24,
+        "recall@5": 0.3541666666666667,
+        "complete@5": 0.2916666666666667,
+        "recall@10": 0.4375,
+        "complete@10": 0.375
+      },
+      "single": {
+        "n": 12,
+        "recall@5": 0.3333333333333333,
+        "complete@5": 0.3333333333333333,
+        "recall@10": 0.5,
+        "complete@10": 0.5
+      },
+      "multi": {
+        "n": 12,
+        "recall@5": 0.375,
+        "complete@5": 0.25,
+        "recall@10": 0.375,
+        "complete@10": 0.25
+      },
+      "latency_seconds": {
+        "median": 0.0029148500034352764,
+        "p95": 0.012215320001268971
+      },
+      "contract_filter_failures": 0
+    },
+    "dense": {
+      "overall": {
+        "n": 24,
+        "recall@5": 0.47222222222222227,
+        "complete@5": 0.3333333333333333,
+        "recall@10": 0.6111111111111112,
+        "complete@10": 0.4583333333333333
+      },
+      "single": {
+        "n": 12,
+        "recall@5": 0.5833333333333334,
+        "complete@5": 0.5833333333333334,
+        "recall@10": 0.6666666666666666,
+        "complete@10": 0.6666666666666666
+      },
+      "multi": {
+        "n": 12,
+        "recall@5": 0.36111111111111116,
+        "complete@5": 0.08333333333333333,
+        "recall@10": 0.5555555555555555,
+        "complete@10": 0.25
+      },
+      "latency_seconds": {
+        "median": 0.008460149991151411,
+        "p95": 0.009722450001572725
+      },
+      "contract_filter_failures": 0
+    },
+    "hybrid": {
+      "overall": {
+        "n": 24,
+        "recall@5": 0.4583333333333333,
+        "complete@5": 0.375,
+        "recall@10": 0.638888888888889,
+        "complete@10": 0.5
+      },
+      "single": {
+        "n": 12,
+        "recall@5": 0.5,
+        "complete@5": 0.5,
+        "recall@10": 0.6666666666666666,
+        "complete@10": 0.6666666666666666
+      },
+      "multi": {
+        "n": 12,
+        "recall@5": 0.4166666666666667,
+        "complete@5": 0.25,
+        "recall@10": 0.611111111111111,
+        "complete@10": 0.3333333333333333
+      },
+      "latency_seconds": {
+        "median": 0.0091651999973692,
+        "p95": 0.010499039995193015
+      },
+      "contract_filter_failures": 0
+    },
+    "hybrid_graph": {
+      "overall": {
+        "n": 24,
+        "recall@5": 0.4583333333333333,
+        "complete@5": 0.375,
+        "recall@10": 0.638888888888889,
+        "complete@10": 0.5
+      },
+      "single": {
+        "n": 12,
+        "recall@5": 0.5,
+        "complete@5": 0.5,
+        "recall@10": 0.6666666666666666,
+        "complete@10": 0.6666666666666666
+      },
+      "multi": {
+        "n": 12,
+        "recall@5": 0.4166666666666667,
+        "complete@5": 0.25,
+        "recall@10": 0.611111111111111,
+        "complete@10": 0.3333333333333333
+      },
+      "latency_seconds": {
+        "median": 0.009702499992272351,
+        "p95": 0.019052514994109513
+      },
+      "contract_filter_failures": 0
+    }
+  },
+  "bootstrap_hybrid_graph_minus_hybrid": {
+    "multi_recall@10": {
+      "n_questions": 24,
+      "n_contracts": 15,
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "resamples": 10000,
+      "seed": 573
+    },
+    "multi_recall@5": {
+      "n_questions": 24,
+      "n_contracts": 15,
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "resamples": 10000,
+      "seed": 573
+    },
+    "overall_recall@10": {
+      "n_questions": 48,
+      "n_contracts": 23,
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "resamples": 10000,
+      "seed": 573
+    },
+    "overall_recall@5": {
+      "n_questions": 48,
+      "n_contracts": 23,
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "resamples": 10000,
+      "seed": 573
+    }
+  },
+  "target_plus5pp_multi_recall@10": {
+    "target": 0.05,
+    "observed_diff": 0.0,
+    "met": false,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "pool_size": 100,
+  "rrf_k": 60,
+  "notes": "Recall@k over evidence units (one per required category); unanswerable questions excluded from recall; contract-filter failures count as misses for all systems."
+}

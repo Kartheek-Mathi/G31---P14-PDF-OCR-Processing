@@ -1,5 +1,5 @@
 import pytest
-from docweave.retrieval import plan, Retriever
+from workflow_pilot.retrieval import plan, Retriever
 
 @pytest.mark.parametrize("q,p",[
     ("Which council supervises the team managing Atlas40 Service?",["MANAGED_BY","REPORTS_TO"]),
@@ -15,7 +15,7 @@ def test_invalid_method():
     with pytest.raises(ValueError): Retriever([],[]).search("something","invented")
 def test_health_empty(client): assert client.get("/api/status").json()["documents"]==0
 def test_home_and_headers(client):
-    response=client.get("/"); assert response.status_code==200 and "DocWeave" in response.text
+    response=client.get("/"); assert response.status_code==200 and "Workflow Pilot" in response.text
     assert response.headers["x-content-type-options"]=="nosniff"
 def test_missing_document(client): assert client.get("/api/documents/unknown").status_code==404
 def test_upload_search_export(client,pdf_bytes):

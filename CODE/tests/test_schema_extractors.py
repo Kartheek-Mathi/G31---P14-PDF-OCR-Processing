@@ -1,8 +1,8 @@
 import pytest
 from pathlib import Path
-from docweave.schema import normalize, entity_key, entities, masked, Chunk, make_triple
-from docweave.extractors import RuleExtractor, get_extractor
-from docweave.adapters import validate_llm_triples, OllamaExtractor
+from workflow_pilot.schema import normalize, entity_key, entities, masked, Chunk, make_triple
+from workflow_pilot.extractors import RuleExtractor, get_extractor
+from workflow_pilot.adapters import validate_llm_triples, OllamaExtractor
 
 def chunk(text): return Chunk("c1","d1",1,text,"native")
 

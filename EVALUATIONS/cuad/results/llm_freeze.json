@@ -1,0 +1,61 @@
+{
+  "model_tag": "qwen2.5:7b-instruct",
+  "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "quantization": "Q4_K_M",
+  "ollama_show": "  Model\n    architecture        qwen2          \n    parameters          7.6B           \n    context length      32768          \n    embedding length    3584           \n    quantization        Q4_K_M         \n    template source     go_template    \n\n  Capabilities\n    completion    \n    tools         \n\n  System\n    You are Qwen, created by Alibaba Cloud. You are a helpful assistant.    \n\n  License\n    Apache License               \n    Version 2.0, January 2004    \n    ...                          \n\n",
+  "hardware": {
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "ram_gb": 15.7,
+    "gpu": "NVIDIA GeForce RTX 3050 4GB Laptop GPU, 4096 MiB"
+  },
+  "options": {
+    "temperature": 0,
+    "seed": 573,
+    "num_ctx": 4096
+  },
+  "prompt_hash": "833347c4a1284de3",
+  "few_shot": [
+    {
+      "contract_id": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT",
+      "chunk_id": "54b1773320c6961364082e99",
+      "predicate": "HAS_PARTY"
+    },
+    {
+      "contract_id": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT",
+      "chunk_id": "456433389a531a830b5c467d",
+      "predicate": "GOVERNED_BY"
+    },
+    {
+      "contract_id": "ASHWORTHINC_01_29_1999-EX-10.(D)-PROMOTION AGREEMENT AND NANTZ COMMUNICATIONS, INC.",
+      "chunk_id": "b4572e92c97433153e652e75",
+      "predicate": "EFFECTIVE_ON"
+    },
+    {
+      "contract_id": "ENTERPRISEPRODUCTSPARTNERSLP_07_08_1998-EX-10.3-TRANSPORTATION CONTRACT",
+      "chunk_id": "0b10816633eddb6afa5370b4",
+      "predicate": "REQUIRES_NOTICE"
+    }
+  ],
+  "seed": 573,
+  "date": "2026-11-29",
+  "pilot": {
+    "n": 10,
+    "chunk_ids": [
+      "ea9348119bb3a70588fe8e19",
+      "ee164c2ea6b0e5c05b758f70",
+      "dd9043be4ec336a27e6cc1a4",
+      "6270386c088df30bdd0d7229",
+      "517cd226f09c8cd197c8d2cf",
+      "22b8216cb65afe8e8caacdb7",
+      "87299f897212abb59b355fe3",
+      "b928080d99f3e5e7739c1fec",
+      "a79c5d869db58e1cfc124587",
+      "9c3c8de2e5b77c5224e0575d"
+    ],
+    "median_seconds": 12.53,
+    "errors": 0,
+    "accepted": 7
+  },
+  "flagged_cap_per_contract": 40,
+  "hardware_ladder": "(b) 4 GB VRAM < 6 GB, 16 GB RAM: 7B with partial GPU offload; LLM calls capped so the projected run time is <= 4 h"
+}

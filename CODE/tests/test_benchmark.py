@@ -1,7 +1,7 @@
 from pathlib import Path
 import json
-from docweave.schema import entities
-from docweave.extractors import get_extractor
+from workflow_pilot.schema import entities
+from workflow_pilot.extractors import get_extractor
 ROOT=Path(__file__).resolve().parents[2]
 
 def rows(name): return [json.loads(r) for r in (ROOT/"DATA/annotations"/name).read_text().splitlines()]
