@@ -1,66 +1,85 @@
 # PDF/OCR Processing for Workflow Digitalization
 
-CSE 573 Semantic Web Mining · Fall 2026 · Project 14 · Group 31
-
 Jatin Kumar Reddimalla · Kartheek Mathi · Sai Sreekar Kallem
 
-## What we built
+## Overview
 
-Contracts are long, and the answer to a simple question ("who are the parties, and what is the notice period?") is often spread across several clauses on different pages. We wanted a tool that answers questions like that and shows its work: every answer points back to the exact passage and page it came from.
+An evidence-linked document understanding pipeline that converts commercial contract PDFs into a provenance-preserving knowledge graph and supports source-cited question answering.
 
-You pick a contract and ask a question. The system finds the relevant passages, answers with citations, and draws a small graph of the parties, dates, jurisdictions and notice periods it found, where every edge links back to the sentence it came from. If the contract doesn't contain enough evidence, it says so instead of guessing.
+Contract questions frequently require evidence from multiple clauses located on different pages, for example identifying the contracting parties together with the renewal notice period. Given a contract and a natural-language question, the system:
 
-This is a class project, not a legal tool. Please don't use it for legal advice.
+- retrieves the supporting passages;
+- generates an answer with citations to document, page and chunk;
+- presents the relevant entity–relation subgraph, where every edge is traceable to its source sentence.
 
-![Streamlit demo](EVALUATIONS/cuad/screenshots/streamlit_demo.png)
+When the retrieved evidence is insufficient, the system abstains. It distinguishes insufficient evidence from a confirmed absence of the provision.
 
-## How it works
+The system is a research prototype and does not provide legal advice.
 
-1. **Read the PDF.** We take the text layer with pypdf. Pages without text (scans) go through Tesseract OCR.
-2. **Split into chunks.** Clause-aware chunks of up to 200 wordpieces, keeping the page number.
-3. **Classify clauses.** TF-IDF + logistic regression, compared with frozen MiniLM embeddings + logistic regression, over 8 CUAD categories.
-4. **Extract relations.** A rule-based extractor and Qwen2.5-7B-Instruct (running locally through Ollama) produce four relation types: `HAS_PARTY`, `GOVERNED_BY`, `EFFECTIVE_ON`, `REQUIRES_NOTICE`. A relation is only kept if its quoted sentence really appears in the passage.
-5. **Build the graph.** Relations are stored in SQLite (and optionally mirrored to Neo4j) with document, page and quote.
-6. **Retrieve.** We compare BM25, dense (MiniLM), a hybrid of the two (reciprocal rank fusion), and the hybrid plus graph expansion.
-7. **Answer.** The same local model answers from the retrieved passages with citations, or abstains.
+## System Architecture
 
-## Data
-
-- **CUAD v1** (The Atticus Project, CC BY 4.0): 120 commercial contracts sampled from the 510 in CUAD, split 72 train / 24 validation / 24 test. Near-duplicate contracts stay in the same split. Test labels are never used for training or tuning.
-- **Eight categories:** Parties, Agreement Date, Effective Date, Expiration Date, Renewal Term, Notice Period To Terminate Renewal, Governing Law, Termination For Convenience.
-- **Questions:** 60 test questions generated from CUAD annotations: 24 single-clause, 24 multi-clause and 12 unanswerable.
-- **Workflow pilot:** before moving to contracts, we tested every stage on 48 small generated workflow PDFs where we knew the right answers. That pilot is kept in `CODE/workflow_pilot/` and its results are reported separately.
-
-The CUAD PDFs themselves are not in the repo; the pipeline downloads them.
-
-## What we found so far
-
-Contract pipeline (test split):
-
-| What we measured | Result |
+| Stage | Method |
 |---|---|
-| CUAD answer spans matched to our chunks | 98.4% |
+| Document parsing | Native text extraction with pypdf; Tesseract OCR for image-only pages |
+| Chunking | Clause-aware segmentation, maximum 200 wordpieces with 40-wordpiece overlap; page identifiers retained |
+| Clause classification | One-vs-rest logistic regression on TF-IDF (1,2)-gram features, compared with frozen all-MiniLM-L6-v2 embeddings |
+| Relation extraction | Rule-based extractor and Qwen2.5-7B-Instruct (local inference via Ollama, temperature 0, JSON-schema output) |
+| Graph construction | SQLite system of record with optional Neo4j mirror; contract-scoped node identifiers |
+| Retrieval | BM25, dense retrieval (MiniLM), hybrid reciprocal rank fusion (k = 60), and hybrid retrieval with graph expansion |
+| Answer generation | Citation-grounded answers from a 2,000-token evidence budget, with abstention |
+
+**Relation schema:** `HAS_PARTY`, `GOVERNED_BY`, `EFFECTIVE_ON`, `REQUIRES_NOTICE`.
+
+**Acceptance rules for extracted relations:**
+- the relation must pass schema validation;
+- its quoted sentence must appear verbatim in the parsed passage;
+- its object must appear in that quotation.
+
+Negations, conditions and relative dates remain attached to the evidence.
+
+## Dataset
+
+| Component | Description |
+|---|---|
+| Corpus | CUAD v1 (The Atticus Project, CC BY 4.0); 120 commercial contracts sampled from 510 with seed 573 |
+| Split | 72 train / 24 validation / 24 test; near-duplicate contract families are confined to a single split |
+| Categories | Parties, Agreement Date, Effective Date, Expiration Date, Renewal Term, Notice Period To Terminate Renewal, Governing Law, Termination For Convenience |
+| Test questions | 60 questions derived from CUAD annotations: 24 single-clause, 24 multi-clause, 12 unanswerable |
+| Controlled pilot | 48 generated workflow PDFs with known ground truth, used to validate each pipeline stage |
+
+Test annotations are excluded from training, hyperparameter selection and graph construction. Source contract PDFs are downloaded by the pipeline and are not stored in the repository.
+
+## Experimental Results
+
+### Contract Pipeline (Test Split)
+
+| Metric | Result |
+|---|---|
+| Span alignment coverage | 98.4% |
 | Clause classification, macro-F1 | TF-IDF 0.648 · MiniLM 0.529 |
-| Multi-clause Recall@10 | BM25 0.806 · dense 0.785 · hybrid 0.868 · hybrid + graph 0.868 |
-| Abstention accuracy (hybrid / hybrid + graph) | 63.3% / 63.3% |
+| Multi-clause Recall@10 | BM25 0.806 · Dense 0.785 · Hybrid 0.868 · Hybrid + Graph 0.868 |
+| Abstention accuracy | Hybrid 63.3% · Hybrid + Graph 63.3% |
 
-The honest headline: **graph expansion did not improve retrieval yet.** Hybrid and hybrid + graph returned the same top 10 for every test question. Two reasons: every relation hangs off the contract node, so the graph is a star rather than a chain of linked facts, and passages added by expansion score too low to enter the top 10. Fixing this is our main task before the final report.
+Graph expansion produced no measurable retrieval gain on the contract corpus. Its top-10 rankings were identical to hybrid retrieval for every test question, for two reasons:
 
-Workflow pilot (48 generated PDFs):
+- **Graph shape:** all extracted relations originate at the contract node, which yields a star-shaped graph without multi-hop entity chains.
+- **Expansion scoring:** expanded passages are scored below the hybrid top-10 threshold.
 
-| What we measured | Result |
+### Controlled Pilot (48 Generated Documents)
+
+| Metric | Result |
 |---|---|
-| Evidence Recall@5, keyword search vs graph + keyword search | 74.1% vs 100% |
-| Relation F1 on reworded sentences: rules / TF-IDF / BiLSTM | 0.000 / 0.833 / 0.708 |
-| Tesseract OCR on 4 scanned pages | 3.8% character error rate, 3.7% word error rate |
+| Evidence Recall@5 | TF-IDF 74.1% · Graph + TF-IDF 100% |
+| Relation macro-F1 on unseen phrasing | Rules 0.000 · TF-IDF + LR 0.833 · BiLSTM 0.708 |
+| OCR on image-only pages (4 pages) | CER 3.8% · WER 3.7% |
 
-On the pilot, following graph links clearly helps with two-hop questions. The contract results above show that this doesn't carry over automatically, which is what we're working on.
+On the controlled pilot, graph traversal recovers the full evidence for two-hop questions. The contract results show that this benefit depends on the graph containing multi-hop entity chains.
 
-All numbers come from files in `EVALUATIONS/cuad/results/` and `EVALUATIONS/results/metrics.json`.
+Result files: `EVALUATIONS/cuad/results/` and `EVALUATIONS/results/metrics.json`.
 
-## Running it
+## Installation and Usage
 
-You need Python 3.11 or 3.12. These steps are for Windows Command Prompt; on macOS or Linux, activate with `source .venv/bin/activate`.
+**Requirements:** Python 3.11 or 3.12. The commands below are for Windows Command Prompt. On macOS or Linux, activate the environment with `source .venv/bin/activate`.
 
 ```bat
 python -m venv .venv
@@ -69,18 +88,18 @@ pip install -r requirements-lock.txt
 python -m pytest -q
 ```
 
-The tests run offline and should end with `97 passed, 1 skipped` (the skipped one needs Neo4j).
+The test suite runs offline. The expected result is `97 passed, 1 skipped`; the skipped test requires a live Neo4j instance.
 
-**Quick look at the workflow pilot** (no downloads):
+### Controlled Pilot Application
 
 ```bat
 python CODE\run.py seed
 python CODE\run.py serve
 ```
 
-Then open http://127.0.0.1:8000.
+Available at http://127.0.0.1:8000.
 
-**The contract demo:**
+### Contract Pipeline and Interface
 
 ```bat
 cd CODE
@@ -93,52 +112,43 @@ cd ..
 streamlit run CODE\cuadgraph\app\streamlit_app.py
 ```
 
-Then open http://localhost:8501.
+Available at http://localhost:8501.
 
-Optional extras:
+### Optional Components
 
-- **Ollama** with `qwen2.5:7b-instruct` for LLM extraction (`python -m cuadgraph extract --extractor llm`) and written answers.
-- **Docker** for the Neo4j mirror (`python -m cuadgraph ingest`, with `NEO4J_PASSWORD` set in `.env`).
-- **Tesseract** for scanned pages.
+| Component | Purpose |
+|---|---|
+| Ollama with `qwen2.5:7b-instruct` | LLM relation extraction (`python -m cuadgraph extract --extractor llm`) and answer generation |
+| Docker | Neo4j mirror (`python -m cuadgraph ingest`, with `NEO4J_PASSWORD` set in `.env`) |
+| Tesseract OCR | Text recognition for image-only pages |
 
-Everything else works without them. To regenerate the results, run `questions`, `retrieve-eval` and `answer-eval` from `CODE/`. More detail is in [DOCS/demo_runbook.md](DOCS/demo_runbook.md).
+To regenerate the evaluation results, run `questions`, `retrieve-eval` and `answer-eval` from `CODE/`. Detailed operating instructions are in [DOCS/demo_runbook.md](DOCS/demo_runbook.md).
 
-## What's in the repo
+## Repository Structure
 
 ```text
-CODE/cuadgraph/        contract pipeline and Streamlit app
-CODE/workflow_pilot/   workflow pilot (web app, extractors, graph view)
-CODE/tests/            offline tests
-CODE/tools/            deck builder, submission checks, pilot scripts
-DATA/                  CUAD manifest and questions, pilot PDFs and labels
-EVALUATIONS/           results, figures and screenshots
-DOCS/                  architecture, runbook, deviations from the proposal, sources
-SUBMISSION/            DEMO presentation
+CODE/cuadgraph/        Contract pipeline and Streamlit interface
+CODE/workflow_pilot/   Controlled pilot application, extractors and graph view
+CODE/tests/            Offline test suite
+CODE/tools/            Presentation builder, validation and pilot scripts
+DATA/                  CUAD manifest and questions; pilot documents and annotations
+EVALUATIONS/           Results, figures and screenshots
+DOCS/                  Architecture, runbook, design notes and references
+SUBMISSION/            Project presentation
 ```
 
-## Feedback we addressed
+## Evaluation Methodology
 
-- **Fair Recall@k references.** Reference passages come from CUAD spans matched to chunks. Passages a retriever finds that aren't in the references go into a blind review sheet, and accepted ones count as correct on the next run. Details in [DOCS/evidence_evaluation.md](DOCS/evidence_evaluation.md).
-- **Quote verification.** An extracted relation is rejected if its quoted sentence isn't in the parsed passage.
-- **1-hop vs multi-hop questions.** The evaluation now labels each question by how many graph hops its evidence needs. These labels appear after the next `retrieve-eval` run.
+- **Reference evidence:** reference passages are derived by aligning CUAD answer spans to chunks.
+- **Additional correct passages:** relevant passages that retrievers return outside the references are pooled into a blinded adjudication sheet. Accepted passages are counted as valid evidence when the evaluation is rerun ([DOCS/evidence_evaluation.md](DOCS/evidence_evaluation.md)).
+- **Provenance verification:** extracted relations are rejected when the quoted sentence is absent from the parsed passage.
+- **Hop analysis:** each question is labelled 1-hop or multi-hop according to the graph distance between its evidence passages, so the effect of graph traversal can be assessed separately from multi-clause retrieval.
+- **Statistical testing:** the hybrid vs hybrid + graph comparison uses a paired 95% bootstrap confidence interval, resampled over contracts (10,000 resamples).
 
-## Still to do (before December 9)
+## Contributors
 
-- Rerun retrieval with reviewed evidence and report 1-hop vs multi-hop results
-- Fix graph expansion so it can add passages that matter
-- Scan/OCR benchmark on contracts (Tesseract vs Docling vs SmolDocling)
-- Ablations, human answer ratings, runtime and cost
-
-Where we differ from the proposal is written down in [DOCS/cuad_deviations.md](DOCS/cuad_deviations.md).
-
-## Team
-
-| Member | Main responsibility |
+| Contributor | Responsibilities |
 |---|---|
-| Jatin Kumar Reddimalla | Data and splits, PDF/OCR parsing, TF-IDF classifier |
-| Kartheek Mathi | Graph schema, triplet extraction, entity normalization, Neo4j |
-| Sai Sreekar Kallem | Retrieval, graph expansion, interface, answer evaluation |
-
-## Credits
-
-CUAD v1 by The Atticus Project (CC BY 4.0). Models: Qwen2.5-7B-Instruct and all-MiniLM-L6-v2. Other libraries and tools are listed in [third_party_notices.md](third_party_notices.md), with references in [DOCS/sources.md](DOCS/sources.md).
+| Jatin Kumar Reddimalla | Corpus construction and data splits, PDF/OCR parsing, common data schema, TF-IDF classification |
+| Kartheek Mathi | Graph schema, relation extraction, entity normalization, Neo4j integration |
+| Sai Sreekar Kallem | Retrieval and graph expansion, user interface, answer evaluation |
